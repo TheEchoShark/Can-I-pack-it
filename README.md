@@ -1,4 +1,4 @@
-# Pack check South Africa
+# Can I pack it
 
 An offline-capable app that tells passengers whether an item may go in cabin baggage, hold baggage, or neither on flights from South Africa. Type an item or a brand (knife, Samsung Galaxy, biltong, Glock) and pick the closest match from the dropdown.
 
@@ -38,7 +38,7 @@ Not built here, because it needs Android Studio and Xcode plus developer account
 ```
 npm init -y
 npm i @capacitor/core @capacitor/cli @capacitor/android @capacitor/ios
-npx cap init "Pack check" za.co.example.packcheck --web-dir=docs
+npx cap init "Can I pack it" za.co.example.canipackit --web-dir=docs
 npx cap add android
 npx cap add ios
 npx cap sync
@@ -46,7 +46,7 @@ npx cap open android    # build and sign in Android Studio
 npx cap open ios        # build and sign in Xcode (needs a Mac)
 ```
 
-Replace `za.co.example.packcheck` with an identifier you own. Apple may reject apps that only wrap a website, so add something native or keep the installable web app.
+Replace `za.co.example.canipackit` with an identifier you own. Apple may reject apps that only wrap a website, so add something native or keep the installable web app.
 
 ## Before you publish
 

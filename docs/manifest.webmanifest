@@ -1,7 +1,7 @@
 {
-  "name": "Pack check South Africa",
-  "short_name": "Pack check",
-  "description": "Check what you can take in cabin and hold baggage on flights from South Africa.",
+  "name": "Can I pack it",
+  "short_name": "Can I pack it",
+  "description": "Can I pack it? Check what you can take in cabin and hold baggage on flights from South Africa.",
   "lang": "en-ZA",
   "start_url": "./",
   "scope": "./",

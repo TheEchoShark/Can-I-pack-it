@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Pack check South Africa: word matrix and page builder.
+"""Can I pack it: word matrix and page builder for flights from South Africa.
 
 Run:  python3 build.py
 Writes:
   word_matrix.csv   one row per search term (brand, synonym or item name) mapped to an item
   word_matrix.json  the same data plus the item rules, for other apps to reuse
-  pack-check-south-africa.html   the page, with the matrix and matcher embedded
+  can-i-pack-it.html   the page, with the matrix and matcher embedded
 
 No third-party packages are needed. Edit ITEMS below to add terms or change a rule.
 Each rule must cite at least one key from SOURCES. Reviewed 15 Dec 2026.
@@ -333,12 +333,12 @@ APP_HEAD = """<!doctype html>
 <html lang="en-ZA"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Check what you can take in cabin and hold baggage on flights from South Africa. Works offline.">
+<meta name="description" content="Can I pack it? Check what you can take in cabin and hold baggage on flights from South Africa. Works offline.">
 <meta name="theme-color" content="#eef1f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e1923" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Pack check">
+<meta name="apple-mobile-web-app-title" content="Can I pack it">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -375,7 +375,7 @@ APP_JS = """<script>
 </script>
 """
 
-SW = """/* Offline cache for Pack check South Africa. Version changes whenever index.html changes. */
+SW = """/* Offline cache for Can I pack it. Version changes whenever index.html changes. */
 const VERSION = "%(version)s";
 const CACHE = "pack-check-" + VERSION;
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
@@ -414,9 +414,9 @@ self.addEventListener("fetch", (e) => {
 """
 
 MANIFEST = {
-    "name": "Pack check South Africa",
-    "short_name": "Pack check",
-    "description": "Check what you can take in cabin and hold baggage on flights from South Africa.",
+    "name": "Can I pack it",
+    "short_name": "Can I pack it",
+    "description": "Can I pack it? Check what you can take in cabin and hold baggage on flights from South Africa.",
     "lang": "en-ZA",
     "start_url": "./",
     "scope": "./",
@@ -478,7 +478,7 @@ def main():
     matcher = (HERE / "matcher.js").read_text(encoding="utf-8")
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = html.replace("/*MATCHER*/", matcher).replace("/*DATA*/", "var DATA=" + blob + ";")
-    (HERE / "pack-check-south-africa.html").write_text(html, encoding="utf-8")
+    (HERE / "can-i-pack-it.html").write_text(html, encoding="utf-8")
     print("items:", len(ITEMS), "terms:", len(terms), "categories:", len(CATEGORIES), "html bytes:", len(html.encode("utf-8")))
     build_app(html)
 
