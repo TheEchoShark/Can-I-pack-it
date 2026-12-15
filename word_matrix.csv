@@ -1,0 +1,906 @@
+term,kind,item_id,item_name,category,cabin,hold,cabin_international,hold_international
+Mobile phone,item,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+phone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+cellphone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+cell phone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+mobile,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+smartphone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+handset,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+android phone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+foldable phone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+feature phone,synonym,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+iPhone,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+iPhone 15,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+iPhone 16,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Apple iPhone,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Samsung Galaxy,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Samsung Galaxy S24,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Samsung Galaxy S25,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Galaxy A15,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Galaxy A55,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Galaxy Z Fold,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Galaxy Z Flip,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Galaxy Note,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Huawei,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Huawei Nova,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Huawei Pura,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Xiaomi,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Redmi,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Poco,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Oppo,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Vivo,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Realme,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+OnePlus,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Google Pixel,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Motorola,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Moto G,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Nokia,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Honor,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Tecno,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Infinix,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+ZTE,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Sony Xperia,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+Nothing Phone,brand,phone,Mobile phone,Phones and electronics,yes,ask,yes,ask
+"Laptop, tablet or e-reader",item,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+laptop,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+notebook,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+tablet,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+e-reader,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+ereader,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+computer,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+chromebook,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+gaming laptop,synonym,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+MacBook,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+MacBook Air,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+MacBook Pro,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+iPad,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+iPad Pro,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+iPad Mini,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Samsung Galaxy Tab,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Lenovo,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+ThinkPad,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Dell,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Dell XPS,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+HP,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+HP Pavilion,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Asus,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+ASUS ROG,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Acer,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Microsoft Surface,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Kindle,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Huawei MatePad,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Razer,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+Alienware,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+MSI,brand,laptop,"Laptop, tablet or e-reader",Phones and electronics,yes,ask,yes,ask
+"Smartwatch, earbuds or headphones",item,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+smartwatch,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+smart watch,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+earbuds,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+earphones,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+headphones,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+headset,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+fitness tracker,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+wireless earbuds,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+noise cancelling headphones,synonym,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Apple Watch,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+AirPods,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+AirPods Pro,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Galaxy Buds,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Galaxy Watch,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Fitbit,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Garmin,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Bose QuietComfort,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Sony WH-1000XM5,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Beats,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Jabra,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Huawei Watch,brand,wearable,"Smartwatch, earbuds or headphones",Phones and electronics,yes,ask,yes,ask
+Camera or drone,item,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+camera,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+dslr,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+mirrorless,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+drone,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+quadcopter,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+action camera,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+camcorder,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+video camera,synonym,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+GoPro,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+GoPro Hero,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Canon,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Canon EOS,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Nikon,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Sony Alpha,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Fujifilm,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+DJI,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+DJI Mini,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+DJI Mavic,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Insta360,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Panasonic Lumix,brand,camera,Camera or drone,Phones and electronics,yes,ask,yes,ask
+Bluetooth speaker up to 100 Wh,item,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+speaker,synonym,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+bluetooth speaker,synonym,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+portable speaker,synonym,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+party speaker,synonym,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+boombox,synonym,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+soundbar,synonym,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+JBL,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+JBL Flip,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+JBL Charge,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+Bose SoundLink,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+Sony SRS,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+Marshall,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+Ultimate Ears Boom,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+Anker Soundcore,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+Sonos Roam,brand,speaker,Bluetooth speaker up to 100 Wh,Phones and electronics,yes,no,yes,no
+E-cigarette or vape,item,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+vape,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+vaping,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+e-cigarette,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+electronic cigarette,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+vape pen,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+heated tobacco,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+disposable vape,synonym,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Juul,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Elf Bar,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Vuse,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+IQOS,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Geek Bar,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Lost Mary,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+SMOK,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Voopoo,brand,vape,E-cigarette or vape,Phones and electronics,yes,no,yes,no
+Power bank up to 100 Wh,item,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+power bank,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+powerbank,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+portable charger,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+battery pack,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+external battery,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+phone charger battery,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+mAh,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+jump starter,synonym,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Anker,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Anker PowerCore,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Xiaomi Mi Power Bank,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Baseus,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Romoss,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Belkin,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Ugreen,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Samsung power bank,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Volt,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Mophie,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Aukey,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+INIU,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Ravpower,brand,powerbank,Power bank up to 100 Wh,Batteries and power,yes,no,yes,no
+Power bank over 100 Wh,item,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+large power bank,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+power station,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+portable power station,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+30000 mAh,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+40000 mAh,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+camping battery,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+solar generator,synonym,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+Jackery,brand,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+EcoFlow,brand,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+Goal Zero,brand,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+Bluetti,brand,powerbank_big,Power bank over 100 Wh,Batteries and power,no,no,no,no
+Spare lithium battery up to 100 Wh,item,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+spare battery,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+loose battery,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+lithium battery,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+lithium ion,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+18650,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+rechargeable battery,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+camera battery,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+phone battery,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+button cell,synonym,spare100,Spare lithium battery up to 100 Wh,Batteries and power,yes,no,yes,no
+"Spare lithium-ion battery, 100 to 160 Wh",item,spare160,"Spare lithium-ion battery, 100 to 160 Wh",Batteries and power,cond,no,cond,no
+large battery,synonym,spare160,"Spare lithium-ion battery, 100 to 160 Wh",Batteries and power,cond,no,cond,no
+drone battery,synonym,spare160,"Spare lithium-ion battery, 100 to 160 Wh",Batteries and power,cond,no,cond,no
+laptop spare battery,synonym,spare160,"Spare lithium-ion battery, 100 to 160 Wh",Batteries and power,cond,no,cond,no
+camera battery 160 Wh,synonym,spare160,"Spare lithium-ion battery, 100 to 160 Wh",Batteries and power,cond,no,cond,no
+e-bike battery,synonym,spare160,"Spare lithium-ion battery, 100 to 160 Wh",Batteries and power,cond,no,cond,no
+"Hoverboard, e-scooter or similar device",item,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+hoverboard,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+hover board,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+balance board,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+self-balancing scooter,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+electric scooter,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+e-scooter,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+segway,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+electric skateboard,synonym,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+Ninebot,brand,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+Hover-1,brand,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+Swagtron,brand,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+Razor,brand,hoverboard,"Hoverboard, e-scooter or similar device",Batteries and power,no,no,no,no
+Smart luggage with a battery,item,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+smart luggage,synonym,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+smart suitcase,synonym,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+suitcase with battery,synonym,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+connected luggage,synonym,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+bag with charger,synonym,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+motorised luggage,synonym,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+Away Carry-On,brand,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+Bluesmart,brand,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+Modobag,brand,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+Cowarobot,brand,smartbag,Smart luggage with a battery,Batteries and power,cond,cond,cond,cond
+Security-type case with lithium batteries or pyrotechnics,item,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+attache case,synonym,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+cash box,synonym,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+cash bag,synonym,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+alarm case,synonym,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+security bag,synonym,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+tamper bag,synonym,secucase,Security-type case with lithium batteries or pyrotechnics,Batteries and power,no,no,no,no
+Solid food and snacks,item,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+food,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+snacks,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+sandwich,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+lunch,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+meal,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+bread,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+cake,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+biscuits,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+rusks,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+chocolate,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+sweets,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+chips,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+crisps,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+nuts,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+dried fruit,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+cereal bar,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+takeaway,synonym,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Ouma Rusks,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Simba,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Lay's,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Cadbury,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Lindt,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Beacon,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Bar One,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Peppermint Crisp,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+Woolworths snacks,brand,food,Solid food and snacks,Food and drink,yes,yes,yes,yes
+"Biltong, meat, dairy, eggs and honey",item,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+biltong,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+droewors,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+dried sausage,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+boerewors,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+meat,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+chicken,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+beef,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+pork,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+cheese,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+milk,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+dairy,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+eggs,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+animal products,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+honey,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+fish,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+seafood,synonym,meat,"Biltong, meat, dairy, eggs and honey",Food and drink,ask,ask,ask,ask
+"Fresh fruit, vegetables, plants and seeds",item,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+fruit,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+vegetables,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+avocado,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+apples,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+oranges,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+citrus,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+bananas,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+seeds,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+plants,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+flowers,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+bulbs,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+wood,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+protea,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+herbs,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+potatoes,synonym,produce,"Fresh fruit, vegetables, plants and seeds",Food and drink,ask,ask,ask,ask
+"Sauces, spreads, soups and other wet foods",item,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+sauce,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+jam,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+honey,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+peanut butter,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+yoghurt,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+yogurt,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+soup,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+chutney,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+peri-peri,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+spread,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+olive oil,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+cooking oil,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+syrup,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+gravy,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+dip,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+pate,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+hummus,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+ketchup,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+mayonnaise,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+mustard,synonym,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Nando's sauce,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Mrs Ball's,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Bovril,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Marmite,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Black Cat,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Wilkins,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Koo,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+All Gold,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Ina Paarman,brand,wetfood,"Sauces, spreads, soups and other wet foods",Food and drink,yes,yes,cond,yes
+Dry ice for keeping food cold,item,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+dry ice,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+cooler box,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+cooler bag,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+ice pack,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+perishables,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+frozen food,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+carbon dioxide,synonym,dryice,Dry ice for keeping food cold,Food and drink,ask,cond,ask,cond
+"Wine, beer and drinks up to 24% alcohol",item,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+wine,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+beer,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+cider,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+sparkling wine,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+champagne,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+prosecco,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+lager,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+rose,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+liqueur,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+cream liqueur,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+duty free,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+alcohol,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+drinks,synonym,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Castle Lager,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Black Label,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Windhoek,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Savanna,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Hunters Dry,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Hunters Gold,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Heineken,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Corona,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Amstel,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Carling,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Brutal Fruit,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Nederburg,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Two Oceans,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Four Cousins,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Kleine Zalze,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Amarula,brand,alc24,"Wine, beer and drinks up to 24% alcohol",Food and drink,yes,yes,cond,yes
+Spirits over 24% and up to 70% alcohol,item,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+whisky,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+whiskey,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+brandy,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+vodka,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+gin,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+rum,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+tequila,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+spirits,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+cognac,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+liquor,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+schnapps,synonym,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Johnnie Walker,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Jack Daniel's,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Jameson,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Klipdrift,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Richelieu,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Mainstay,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Jagermeister,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Hennessy,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Smirnoff,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Gordon's,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Tanqueray,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+Red Label,brand,alc70,Spirits over 24% and up to 70% alcohol,Food and drink,cond,cond,cond,cond
+"Toiletries, perfume and drinks (liquids, gels, aerosols)",item,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+liquids,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+gels,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+aerosols,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+shampoo,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+conditioner,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+perfume,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+cologne,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+deodorant,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+deodorant spray,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+hair spray,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+toothpaste,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+lotion,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+moisturiser,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+sunscreen,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+sunblock,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+mouthwash,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+shower gel,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+water bottle,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+water,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+cold drink,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+juice,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+makeup,synonym,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Dove,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Nivea,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Nivea Sun,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Axe,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Lynx,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Old Spice,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Brut,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Colgate,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Sunsense,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Banana Boat,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Vaseline,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+L'Oreal,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Chanel,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+Dior,brand,toiletries,"Toiletries, perfume and drinks (liquids, gels, aerosols)",Toiletries and liquids,yes,yes,cond,yes
+"Lipstick, lip balm and solid deodorant",item,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+lipstick,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+lip balm,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+solid deodorant,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+stick deodorant,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+chapstick,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+solid perfume,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+lip gloss stick,synonym,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+Carmex,brand,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+Revlon,brand,solidcosm,"Lipstick, lip balm and solid deodorant",Toiletries and liquids,yes,yes,yes,yes
+Powders in cabin baggage,item,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+powder,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+protein powder,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+whey,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+flour,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+talc,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+baby powder,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+salt,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+spice,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+instant coffee,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+coffee,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+icing sugar,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+powdered milk,synonym,powder,Powders in cabin baggage,Toiletries and liquids,cond,yes,cond,yes
+"Medicine, eye drops and contact lens solution",item,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+medication,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+medicine,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+pills,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+tablets,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+painkillers,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+eye drops,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+saline,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+contact lens solution,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+cough syrup,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+inhaler,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+prescription,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+antibiotics,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+vitamins,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+supplements,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+antihistamine,synonym,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Panado,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Disprin,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Grand-Pa,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Voltaren,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Nurofen,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Lemsip,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Rennie,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Strepsils,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+Allergex,brand,medicine,"Medicine, eye drops and contact lens solution",Medical and baby,yes,yes,yes,yes
+"Syringes, needles and insulin",item,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+syringe,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+needle,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+insulin,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+injection,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+diabetic,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+insulin pen,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+epipen,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+lancet,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+glucose monitor,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+sharps,synonym,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+NovoPen,brand,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+Lantus,brand,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+Humalog,brand,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+OneTouch,brand,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+Accu-Chek,brand,syringe,"Syringes, needles and insulin",Medical and baby,cond,ask,cond,ask
+"Baby formula, milk and baby food",item,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+baby formula,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+formula,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+baby milk,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+baby food,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+puree,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+breast milk,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+infant milk,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+toddler milk,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+bottle,synonym,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+NAN,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Lactogen,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Aptamil,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Pelargon,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+S-26,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Purity,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Similac,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Enfamil,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Cerelac,brand,babyfood,"Baby formula, milk and baby food",Medical and baby,yes,yes,yes,yes
+Medical oxygen using liquid oxygen,item,oxygen,Medical oxygen using liquid oxygen,Medical and baby,no,no,no,no
+oxygen,synonym,oxygen,Medical oxygen using liquid oxygen,Medical and baby,no,no,no,no
+liquid oxygen,synonym,oxygen,Medical oxygen using liquid oxygen,Medical and baby,no,no,no,no
+oxygen cylinder,synonym,oxygen,Medical oxygen using liquid oxygen,Medical and baby,no,no,no,no
+oxygen tank,synonym,oxygen,Medical oxygen using liquid oxygen,Medical and baby,no,no,no,no
+portable oxygen,synonym,oxygen,Medical oxygen using liquid oxygen,Medical and baby,no,no,no,no
+Firearm,item,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+gun,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+pistol,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+handgun,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+revolver,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+rifle,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+shotgun,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+hunting rifle,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+air rifle,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+pellet gun,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+bb gun,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+sidearm,synonym,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Glock,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Beretta,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Smith & Wesson,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Ruger,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Taurus,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+CZ,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Walther,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Sig Sauer,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Remington,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Winchester,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Mossberg,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Colt,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Browning,brand,firearm,Firearm,Weapons and self-defence,no,cond,no,cond
+Ammunition,item,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+ammo,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+bullets,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+rounds,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+cartridges,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+shells,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+shotgun shells,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+magazine,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+clip,synonym,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+Federal,brand,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+Hornady,brand,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+Fiocchi,brand,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+PMP,brand,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+Sellier and Bellot,brand,ammo,Ammunition,Weapons and self-defence,no,cond,no,cond
+"Pepper spray, mace",item,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+pepper spray,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+mace,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+self defence spray,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+irritant spray,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+OC spray,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+panic spray,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+defence spray,synonym,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+SABRE,brand,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+Guardian Angel,brand,pepper,"Pepper spray, mace",Weapons and self-defence,no,no,no,no
+Tear gas,item,teargas,Tear gas,Weapons and self-defence,no,no,no,no
+teargas,synonym,teargas,Tear gas,Weapons and self-defence,no,no,no,no
+CS gas,synonym,teargas,Tear gas,Weapons and self-defence,no,no,no,no
+gas canister,synonym,teargas,Tear gas,Weapons and self-defence,no,no,no,no
+riot gas,synonym,teargas,Tear gas,Weapons and self-defence,no,no,no,no
+"Stun gun, taser",item,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+stun gun,synonym,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+taser,synonym,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+shocking device,synonym,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+electroshock weapon,synonym,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+electric shock,synonym,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+stun baton,synonym,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+Streetwise,brand,stungun,"Stun gun, taser",Weapons and self-defence,no,ask,no,ask
+Toy weapon,item,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+toy gun,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+replica,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+airsoft,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+nerf gun,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+water pistol,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+cap gun,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+toy sword,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+imitation firearm,synonym,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+Nerf,brand,toygun,Toy weapon,Weapons and self-defence,no,yes,no,yes
+"Throwing stars, brass knuckles and martial arts devices",item,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+throwing star,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+shuriken,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+ninja star,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+brass knuckles,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+knuckle duster,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+knuckledusters,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+nunchucks,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+nunchaku,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+blackjack,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+cosh,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+baton,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+truncheon,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+club,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+martial arts weapon,synonym,martial,"Throwing stars, brass knuckles and martial arts devices",Weapons and self-defence,no,yes,no,yes
+Sword,item,sword,Sword,Weapons and self-defence,no,yes,no,yes
+katana,synonym,sword,Sword,Weapons and self-defence,no,yes,no,yes
+sabre,synonym,sword,Sword,Weapons and self-defence,no,yes,no,yes
+rapier,synonym,sword,Sword,Weapons and self-defence,no,yes,no,yes
+ceremonial sword,synonym,sword,Sword,Weapons and self-defence,no,yes,no,yes
+fencing sword,synonym,sword,Sword,Weapons and self-defence,no,yes,no,yes
+Flare pistol,item,flarepistol,Flare pistol,Weapons and self-defence,no,no,no,no
+flare gun,synonym,flarepistol,Flare pistol,Weapons and self-defence,no,no,no,no
+signal pistol,synonym,flarepistol,Flare pistol,Weapons and self-defence,no,no,no,no
+marine flare,synonym,flarepistol,Flare pistol,Weapons and self-defence,no,no,no,no
+distress flare,synonym,flarepistol,Flare pistol,Weapons and self-defence,no,no,no,no
+"Knife (pocket, kitchen, Swiss Army or multi-tool)",item,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+knives,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+pocket knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+penknife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+kitchen knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+steak knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+bread knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+chef knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+butter knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+cutlery,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+multi-tool,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+multitool,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+machete,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+panga,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+blade,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+sharp object,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+cleaver,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+letter opener,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+fruit knife,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+braai tongs,synonym,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Victorinox,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Swiss Army,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Leatherman,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Opinel,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Gerber,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Wusthof,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Zwilling,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Tramontina,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Okapi,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Tefal,brand,knife,"Knife (pocket, kitchen, Swiss Army or multi-tool)",Knives and tools,ask,yes,ask,yes
+Hunting knife,item,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+skinning knife,synonym,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+bowie knife,synonym,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+survival knife,synonym,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+fixed blade knife,synonym,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+bushcraft knife,synonym,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+Buck,brand,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+Gerber,brand,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+Ka-Bar,brand,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+Morakniv,brand,huntknife,Hunting knife,Knives and tools,no,yes,no,yes
+Religious knife,item,kirpan,Religious knife,Knives and tools,no,yes,no,yes
+kirpan,synonym,kirpan,Religious knife,Knives and tools,no,yes,no,yes
+ceremonial knife,synonym,kirpan,Religious knife,Knives and tools,no,yes,no,yes
+ritual knife,synonym,kirpan,Religious knife,Knives and tools,no,yes,no,yes
+Metal scissors with pointed tips,item,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+scissors,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+shears,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+pair of scissors,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+craft scissors,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+nail scissors,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+sewing scissors,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+pointed scissors,synonym,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+Fiskars,brand,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+Singer,brand,scissors,Metal scissors with pointed tips,Knives and tools,no,yes,no,yes
+Box cutter,item,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+stanley knife,synonym,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+utility knife,synonym,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+craft knife,synonym,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+snap-off blade,synonym,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+scalpel,synonym,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+Stanley,brand,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+X-Acto,brand,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+Olfa,brand,boxcutter,Box cutter,Knives and tools,no,yes,no,yes
+Razor with a loose blade,item,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+razor,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+safety razor,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+straight razor,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+shaving blade,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+razor blade,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+loose blade,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+disposable razor,synonym,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+Gillette,brand,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+Wilkinson Sword,brand,razorblade,Razor with a loose blade,Knives and tools,no,yes,no,yes
+"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",item,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+screwdriver,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+hammer,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+wrench,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+spanner,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+pliers,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+crowbar,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+pry bar,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+mallet,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+toolbox,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+tool kit,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+socket set,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+tools,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+hand tools,synonym,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Stanley,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Bosch,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+DeWalt,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Makita,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Black+Decker,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Hilti,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Ryobi,brand,handtools,"Hand tools (screwdriver, hammer, wrench, pliers, crowbar)",Knives and tools,no,yes,no,yes
+Portable power drill,item,drill,Portable power drill,Knives and tools,no,cond,no,cond
+drill,synonym,drill,Portable power drill,Knives and tools,no,cond,no,cond
+power drill,synonym,drill,Portable power drill,Knives and tools,no,cond,no,cond
+cordless drill,synonym,drill,Portable power drill,Knives and tools,no,cond,no,cond
+power tool,synonym,drill,Portable power drill,Knives and tools,no,cond,no,cond
+electric drill,synonym,drill,Portable power drill,Knives and tools,no,cond,no,cond
+impact driver,synonym,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Bosch,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+DeWalt,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Makita,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Black+Decker,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Hilti,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Ryobi,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Milwaukee,brand,drill,Portable power drill,Knives and tools,no,cond,no,cond
+Corkscrew,item,corkscrew,Corkscrew,Knives and tools,no,yes,no,yes
+wine opener,synonym,corkscrew,Corkscrew,Knives and tools,no,yes,no,yes
+sommelier knife,synonym,corkscrew,Corkscrew,Knives and tools,no,yes,no,yes
+waiter's friend,synonym,corkscrew,Corkscrew,Knives and tools,no,yes,no,yes
+"Axe, ice axe or ice pick",item,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+axe,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+hatchet,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+tomahawk,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+ice axe,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+ice pick,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+camping axe,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+splitting axe,synonym,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+Fiskars,brand,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+Estwing,brand,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+Petzl,brand,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+Gransfors,brand,axe,"Axe, ice axe or ice pick",Knives and tools,no,yes,no,yes
+Golf clubs,item,golf,Golf clubs,Sports equipment,no,yes,no,yes
+golf bag,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+golf,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+driver,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+putter,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+irons,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+wedge,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+golf set,synonym,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Titleist,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Callaway,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+TaylorMade,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Ping,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Cobra,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Srixon,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Mizuno,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Cleveland,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Honma,brand,golf,Golf clubs,Sports equipment,no,yes,no,yes
+Golf balls,item,golfball,Golf balls,Sports equipment,ask,ask,ask,ask
+golf ball,synonym,golfball,Golf balls,Sports equipment,ask,ask,ask,ask
+practice balls,synonym,golfball,Golf balls,Sports equipment,ask,ask,ask,ask
+Titleist Pro V1,brand,golfball,Golf balls,Sports equipment,ask,ask,ask,ask
+Callaway Chrome Soft,brand,golfball,Golf balls,Sports equipment,ask,ask,ask,ask
+Cricket bat or baseball bat,item,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+cricket bat,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+baseball bat,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+bat,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+cricket,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+baseball,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+softball bat,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+willow,synonym,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+Gray-Nicolls,brand,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+Kookaburra,brand,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+Gunn and Moore,brand,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+Slazenger,brand,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+Louisville Slugger,brand,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+Easton,brand,bat,Cricket bat or baseball bat,Sports equipment,no,yes,no,yes
+"Hockey stick, pool cue or ski pole",item,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+hockey stick,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+pool cue,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+snooker cue,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+ski pole,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+ski poles,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+walking pole,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+hiking pole,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+lacrosse stick,synonym,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+Grays,brand,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+Rossignol,brand,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+Atomic,brand,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+Salomon,brand,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+Cuetec,brand,sticks,"Hockey stick, pool cue or ski pole",Sports equipment,no,yes,no,yes
+Bow and arrows,item,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+bow and arrow,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+bows and arrows,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+archery,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+crossbow,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+arrows,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+compound bow,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+recurve bow,synonym,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+Hoyt,brand,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+Bear Archery,brand,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+PSE,brand,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+Mathews,brand,bow,Bow and arrows,Sports equipment,no,yes,no,yes
+Spear gun,item,speargun,Spear gun,Sports equipment,no,yes,no,yes
+speargun,synonym,speargun,Spear gun,Sports equipment,no,yes,no,yes
+spearfishing,synonym,speargun,Spear gun,Sports equipment,no,yes,no,yes
+fishing gun,synonym,speargun,Spear gun,Sports equipment,no,yes,no,yes
+harpoon,synonym,speargun,Spear gun,Sports equipment,no,yes,no,yes
+Cressi,brand,speargun,Spear gun,Sports equipment,no,yes,no,yes
+Beuchat,brand,speargun,Spear gun,Sports equipment,no,yes,no,yes
+Omer,brand,speargun,Spear gun,Sports equipment,no,yes,no,yes
+Riffe,brand,speargun,Spear gun,Sports equipment,no,yes,no,yes
+Lighter,item,lighter,Lighter,Fire and flammables,yes,no,yes,no
+cigarette lighter,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+cigar lighter,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+torch lighter,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+electric lighter,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+usb lighter,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+arc lighter,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+flint,synonym,lighter,Lighter,Fire and flammables,yes,no,yes,no
+Zippo,brand,lighter,Lighter,Fire and flammables,yes,no,yes,no
+Bic,brand,lighter,Lighter,Fire and flammables,yes,no,yes,no
+Clipper,brand,lighter,Lighter,Fire and flammables,yes,no,yes,no
+Ronson,brand,lighter,Lighter,Fire and flammables,yes,no,yes,no
+Lighter fuel and refills,item,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+lighter fuel,synonym,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+lighter fluid,synonym,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+butane refill,synonym,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+refill,synonym,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+zippo fluid,synonym,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+Ronson,brand,lighterfuel,Lighter fuel and refills,Fire and flammables,no,no,no,no
+Strike-anywhere matches,item,strikematch,Strike-anywhere matches,Fire and flammables,no,no,no,no
+matches,synonym,strikematch,Strike-anywhere matches,Fire and flammables,no,no,no,no
+matchbox,synonym,strikematch,Strike-anywhere matches,Fire and flammables,no,no,no,no
+Safety matches,item,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+matches,synonym,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+matchbox,synonym,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+matchstick,synonym,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+braai matches,synonym,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+Lion Matches,brand,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+Swan Vestas,brand,safematch,Safety matches,Fire and flammables,ask,ask,ask,ask
+"Flammable liquids, solids and gases",item,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+petrol,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+paraffin,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+methylated spirits,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+thinners,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+paint thinner,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+firelighters,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+braai firelighters,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+fire starter,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+kerosene,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+diesel,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+gas bottle,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+camping gas,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+butane canister,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+gas cylinder,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+propane,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+spray paint,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+aerosol paint,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+flammable,synonym,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Cadac,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Campingaz,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Primus,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Coleman,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Plascon,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Dulux,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Rust-Oleum,brand,flammable,"Flammable liquids, solids and gases",Fire and flammables,no,no,no,no
+Fire extinguisher,item,extinguisher,Fire extinguisher,Fire and flammables,no,no,no,no
+extinguisher,synonym,extinguisher,Fire extinguisher,Fire and flammables,no,no,no,no
+fire blanket,synonym,extinguisher,Fire extinguisher,Fire and flammables,no,no,no,no
+Chubb,brand,extinguisher,Fire extinguisher,Fire and flammables,no,no,no,no
+Fireworks and explosives,item,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+fireworks,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+sparklers,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+bangers,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+explosives,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+gunpowder,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+dynamite,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+detonators,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+fuses,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+smoke canister,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+smoke bomb,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+firecrackers,synonym,fireworks,Fireworks and explosives,Fire and flammables,no,no,no,no
+Christmas crackers,item,crackers,Christmas crackers,Fire and flammables,no,cond,no,cond
+christmas cracker,synonym,crackers,Christmas crackers,Fire and flammables,no,cond,no,cond
+xmas crackers,synonym,crackers,Christmas crackers,Fire and flammables,no,cond,no,cond
+bon bon,synonym,crackers,Christmas crackers,Fire and flammables,no,cond,no,cond
+party crackers,synonym,crackers,Christmas crackers,Fire and flammables,no,cond,no,cond
+Televisions and plasma screens,item,tv,Televisions and plasma screens,Large items,no,no,no,no
+tv,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+television,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+plasma,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+flat screen,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+monitor,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+smart tv,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+oled,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+led tv,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+screen,synonym,tv,Televisions and plasma screens,Large items,no,no,no,no
+Samsung TV,brand,tv,Televisions and plasma screens,Large items,no,no,no,no
+LG TV,brand,tv,Televisions and plasma screens,Large items,no,no,no,no
+Hisense,brand,tv,Televisions and plasma screens,Large items,no,no,no,no
+Sony Bravia,brand,tv,Televisions and plasma screens,Large items,no,no,no,no
+TCL,brand,tv,Televisions and plasma screens,Large items,no,no,no,no
+Panasonic,brand,tv,Televisions and plasma screens,Large items,no,no,no,no
+Car and motorcycle parts,item,carparts,Car and motorcycle parts,Large items,no,no,no,no
+car parts,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+motorcycle parts,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+engine,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+exhaust,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+gearbox,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+alternator,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+brake pads,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+rims,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+mag wheels,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+tyre,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no
+spares,synonym,carparts,Car and motorcycle parts,Large items,no,no,no,no

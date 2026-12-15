@@ -1,0 +1,55 @@
+# Pack check South Africa
+
+An offline-capable app that tells passengers whether an item may go in cabin baggage, hold baggage, or neither on flights from South Africa. Type an item or a brand (knife, Samsung Galaxy, biltong, Glock) and pick the closest match from the dropdown.
+
+Rules were reviewed on 15 December 2026 from SAA, SACAA and IATA material. This is a prototype and not an official list. Every entry cites its source.
+
+## What is in this folder
+
+| Path | What it is |
+| --- | --- |
+| `app/` | The finished app. Upload this folder to a web host. |
+| `build.py` | Holds all items, rules, brands and synonyms. Run it to rebuild everything. |
+| `template.html`, `matcher.js` | The page and the closest-match search. |
+| `make_icons.py` | Draws the app icons (needs `pip install pillow`). |
+| `word_matrix.csv`, `word_matrix.json` | The word matrix: 905 terms mapped to 62 items. Free to reuse. |
+| `test_matcher.js` | 63 search checks. Run `node test_matcher.js`. |
+
+## Put it on phones
+
+The app is a progressive web app. It needs to be served over HTTPS, then it installs like an app and works with no signal.
+
+1. Upload the contents of `app/` to any static host (GitHub Pages, Netlify and Cloudflare Pages all have free plans).
+2. Open the address on a phone.
+   - **Android (Chrome):** tap Install app on the page, or the browser menu, then Install app.
+   - **iPhone (Safari):** tap Share, then Add to Home Screen.
+3. Open it once with a signal. After that it works offline.
+
+## Change the rules or add words
+
+1. Edit the `item(...)` entries in `build.py`. Each rule needs a source key from `SOURCES`.
+2. Run `python3 build.py`, then `node test_matcher.js`.
+3. Upload `app/` again. The offline cache version changes automatically, so phones pick up the new rules the next time they open the app with a signal.
+
+## Put it in the Play Store and App Store
+
+Not built here, because it needs Android Studio and Xcode plus developer accounts. The usual route is Capacitor, which wraps `app/` in a native shell:
+
+```
+npm init -y
+npm i @capacitor/core @capacitor/cli @capacitor/android @capacitor/ios
+npx cap init "Pack check" za.co.example.packcheck --web-dir=app
+npx cap add android
+npx cap add ios
+npx cap sync
+npx cap open android    # build and sign in Android Studio
+npx cap open ios        # build and sign in Xcode (needs a Mac)
+```
+
+Replace `za.co.example.packcheck` with an identifier you own. Apple may reject apps that only wrap a website, so add something native or keep the installable web app.
+
+## Before you publish
+
+- Keep the "not an official list" wording and the source links.
+- Rules change. Set a review date and re-check SAA, SACAA and IATA. The IATA DGR 68th edition starts on 1 January 2027.
+- Add the other airlines (FlySafair, Airlink, Lift, CemAir) before presenting it as a general South African list. The current rules are mostly SAA's.

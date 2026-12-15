@@ -1,0 +1,187 @@
+<title>Pack check South Africa</title>
+<meta name="claude:search" content="A searchable checklist of items that are prohibited, restricted or allowed in cabin and hold baggage on flights from South Africa. Type an item or brand such as knife, Samsung Galaxy, biltong or Glock and pick the closest match from a dropdown. Filter by category, switch between domestic and international departures, and see the source for each entry. Works like an airport prohibited items chart or a dangerous goods passenger guide.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: airport information board. Sticky search and filters on top, then one row per item with Cabin and Hold status side by side. */
+:root{
+  --bg:#eef1f4; --surface:#ffffff; --fg:#14212e; --muted:#51616f; --line:#d3dbe3; --accent:#0b4f8a; --accent-fg:#ffffff; --hover:#e8f0f8;
+  --yes:#16703f; --yes-bg:#e1f2e8; --cond:#8a5200; --cond-bg:#fbedcf; --no:#b3261e; --no-bg:#fbe3e0; --ask:#46525e; --ask-bg:#e6eaee;
+  --display:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1923; --surface:#16242f; --fg:#e5ecf2; --muted:#9fb0bf; --line:#2a3b49; --accent:#6db3f2; --accent-fg:#0e1923; --hover:#1f3342;
+  --yes:#6fd19a; --yes-bg:#173a2a; --cond:#f0b957; --cond-bg:#402d0c; --no:#ff8f86; --no-bg:#431d1b; --ask:#b6c3cf; --ask-bg:#26343f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1923; --surface:#16242f; --fg:#e5ecf2; --muted:#9fb0bf; --line:#2a3b49; --accent:#6db3f2; --accent-fg:#0e1923; --hover:#1f3342;
+  --yes:#6fd19a; --yes-bg:#173a2a; --cond:#f0b957; --cond-bg:#402d0c; --no:#ff8f86; --no-bg:#431d1b; --ask:#b6c3cf; --ask-bg:#26343f; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5;padding-block:0 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.wrap{max-width:860px;margin:0 auto}
+header{padding-top:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-size:clamp(28px,6vw,40px);line-height:1.1;margin:6px 0 8px;font-weight:600;text-wrap:balance}
+.lede{color:var(--muted);max-width:62ch;margin:0}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);padding:16px 0 12px;margin-top:8px;border-bottom:1px solid var(--line)}
+.search{position:relative}
+.search input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}
+.search input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sug{position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--surface);border:1.5px solid var(--accent);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.18);max-height:min(60vh,420px);overflow-y:auto;z-index:25}
+.sug li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:8px 10px;border-radius:4px;cursor:pointer}
+.sug li[aria-selected="true"],.sug li:hover{background:var(--hover)}
+.sg-main{min-width:0;overflow-wrap:anywhere}
+.sg-main strong{font-weight:600}
+.sg-kind{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-left:6px}
+.sg-sub{grid-column:1;font-size:12.5px;color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.sg-st{grid-column:2;grid-row:1/3;display:flex;gap:6px;font-family:var(--mono);font-size:11.5px}
+.dot{padding:2px 6px;border-radius:4px;font-weight:600;white-space:nowrap}
+.dot.yes{background:var(--yes-bg);color:var(--yes)} .dot.cond{background:var(--cond-bg);color:var(--cond)} .dot.no{background:var(--no-bg);color:var(--no)} .dot.ask{background:var(--ask-bg);color:var(--ask)}
+.try{margin-top:12px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.try button{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--accent);cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:10px}
+.row>*{min-width:0;max-width:100%}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:13px;padding:7px 12px;border:0;background:transparent;color:var(--fg);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:13px;padding:5px 11px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}
+.chips button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.meta{font-family:var(--mono);font-size:12px;color:var(--muted);margin:14px 0 8px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.meta button{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.hand{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin:14px 0 4px;font-size:14px}
+.hand b{font-weight:600}
+ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}
+.item h3{font-family:var(--display);font-size:18px;line-height:1.25;margin:0;font-weight:600}
+.cat{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.status{display:flex;gap:8px}
+.pill{display:flex;flex-direction:column;min-width:104px;padding:6px 10px;border-radius:5px;font-size:13px;font-weight:600;line-height:1.25}
+.pill small{font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;opacity:.85}
+.pill.yes{background:var(--yes-bg);color:var(--yes)} .pill.cond{background:var(--cond-bg);color:var(--cond)} .pill.no{background:var(--no-bg);color:var(--no)} .pill.ask{background:var(--ask-bg);color:var(--ask)}
+.mo{grid-column:1/-1;margin:0;font-size:13px;color:var(--muted)}
+.note{grid-column:1/-1;margin:0;color:var(--fg);max-width:70ch}
+.src{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.src a{color:var(--accent)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:6px;padding:22px;text-align:center;color:var(--muted)}
+footer{margin-top:28px;font-size:13px;color:var(--muted);display:grid;gap:10px}
+footer h2{font-family:var(--display);font-size:16px;color:var(--fg);margin:8px 0 0}
+footer ul{margin:0;padding-left:18px}
+footer a{color:var(--accent)}
+@media (max-width:560px){.chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}.chips button{flex:none;white-space:nowrap;scroll-snap-align:start}.item{grid-template-columns:minmax(0,1fr)}.pill{flex:1;min-width:0}.sug li{grid-template-columns:minmax(0,1fr)}.sg-st{grid-column:1;grid-row:auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Prototype · reviewed 15 Dec 2026</div>
+  <h1>Can I pack it? Flights from South Africa</h1>
+  <p class="lede">Type an item or a brand, such as knife, Samsung Galaxy or biltong, and pick the closest match. You get the cabin and hold rules with the source. Your airline and airport security make the final call.</p>
+</header>
+
+<div class="bar">
+  <div class="search">
+    <input id="q" type="search" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list" aria-label="Search items and brands" placeholder="Search an item or brand" autocomplete="off" spellcheck="false">
+    <ul class="sug" id="sug" role="listbox" hidden></ul>
+  </div>
+</div>
+<div class="try" id="try">Try:</div>
+<div class="row">
+  <div class="seg" role="group" aria-label="Route"><button id="r-dom" aria-pressed="true">Domestic</button><button id="r-intl" aria-pressed="false">International departure</button></div>
+  <div class="chips" id="chips" role="group" aria-label="Category"></div>
+</div>
+
+<div class="hand"><b>Cabin bag weight.</b> ACSA uses a guide of about 5 kg and FlySafair allows 7 kg. Bags that do not comply are sent back to check-in to go in the hold.</div>
+
+<div class="meta" id="count"></div>
+<ul class="list" id="list"></ul>
+
+<footer>
+  <div><strong>This is not an official list.</strong> It is a prototype built from the sources below and may be out of date. Rules differ by airline, route and destination country. If an entry says to ask your airline, do so before you travel. A brand name only helps you find the type of item. The rule that applies is the rule for that type. For dangerous goods questions, SACAA lists dangerousgoodsoperations@caa.co.za.</div>
+  <h2>Sources</h2>
+  <ul id="sources"></ul>
+</footer>
+</div>
+
+<script>
+/*MATCHER*/
+/*DATA*/
+var SRC=DATA.SRC,CATS=DATA.CATS,ITEMS=DATA.ITEMS,BYID={};
+ITEMS.forEach(function(it){BYID[it.id]=it});
+var INDEX=PackMatcher.build(DATA.TERMS);
+var route="dom",cat="All",q="",pick=null,pickTerm="",pickKind="",sugg=[],active=-1;
+var $=function(i){return document.getElementById(i)};
+var LABEL={yes:"Allowed",cond:"Conditions",no:"Not allowed",ask:"Ask airline"},SYM={yes:"✓",cond:"!",no:"✕",ask:"?"};
+var KIND={item:"Item",synonym:"Also called",brand:"Brand"};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function view(it){var r=it.route?it.route[route]:it;return{cabin:r.cabin,hold:r.hold,t:r.t||it.t}}
+function pill(k,v){return '<div class="pill '+v+'"><small>'+k+'</small><span>'+SYM[v]+" "+LABEL[v]+"</span></div>"}
+function dot(k,v){return '<span class="dot '+v+'" title="'+k+': '+LABEL[v]+'">'+k+" "+SYM[v]+"</span>"}
+
+function matches(){
+  if(pick)return[{id:pick,term:pickTerm,kind:pickKind}];
+  if(PackMatcher.norm(q).length>=2)return PackMatcher.search(INDEX,q,60);
+  return ITEMS.map(function(it){return{id:it.id}});
+}
+function render(){
+  var out=matches().filter(function(m){return cat==="All"||BYID[m.id].c===cat});
+  var searching=pick||PackMatcher.norm(q).length>=2;
+  var label=(route==="dom"?"domestic flight":"international departure");
+  var c=out.length+(searching?" match"+(out.length===1?"":"es"):" of "+ITEMS.length+" items")+" · "+label;
+  if(searching)c+=' <button id="clr" type="button">Show all items</button>';
+  $("count").innerHTML=c;
+  $("list").innerHTML=out.length?out.map(function(m){
+    var it=BYID[m.id],v=view(it);
+    var mo=(m.term&&m.term.toLowerCase()!==it.n.toLowerCase())?'<p class="mo">Matched on “'+esc(m.term)+'” ('+KIND[m.kind].toLowerCase()+')</p>':"";
+    return '<li class="item"><div><div class="cat">'+esc(it.c)+'</div><h3>'+esc(it.n)+'</h3></div>'+
+      '<div class="status">'+pill("Cabin",v.cabin)+pill("Hold",v.hold)+'</div>'+mo+
+      '<p class="note">'+esc(v.t)+'</p>'+
+      '<div class="src">'+it.s.map(function(k){return '<a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a>'}).join("")+'</div></li>';
+  }).join(""):'<li class="empty">No item matches “'+esc(q)+'”. Try the type of item instead of the brand, for example “knife” or “battery”. If it is not listed, ask your airline before you pack it.</li>';
+}
+function renderSug(){
+  var box=$("sug"),inp=$("q");
+  if(!sugg.length){box.hidden=true;inp.setAttribute("aria-expanded","false");inp.removeAttribute("aria-activedescendant");return}
+  box.innerHTML=sugg.map(function(s,i){
+    var it=BYID[s.id],v=view(it);
+    return '<li role="option" id="o'+i+'" data-i="'+i+'" aria-selected="'+(i===active)+'">'+
+      '<span class="sg-main"><strong>'+esc(s.term)+'</strong><span class="sg-kind">'+KIND[s.kind]+'</span></span>'+
+      '<span class="sg-sub">'+esc(it.n)+' · '+esc(it.c)+'</span>'+
+      '<span class="sg-st">'+dot("Cabin",v.cabin)+dot("Hold",v.hold)+'</span></li>';
+  }).join("");
+  box.hidden=false;inp.setAttribute("aria-expanded","true");
+  if(active>=0)inp.setAttribute("aria-activedescendant","o"+active);else inp.removeAttribute("aria-activedescendant");
+}
+function closeSug(){sugg=[];active=-1;renderSug()}
+function setQuery(text){
+  q=text;pick=null;
+  sugg=PackMatcher.norm(q).length>=2?PackMatcher.search(INDEX,q,7):[];
+  active=-1;renderSug();render();
+}
+function choose(i){
+  var s=sugg[i];if(!s)return;
+  pick=s.id;pickTerm=s.term;pickKind=s.kind;cat="All";q=s.term;
+  $("q").value=s.term;closeSug();chips();render();
+}
+function chips(){
+  $("chips").innerHTML=["All"].concat(CATS).map(function(c){return '<button data-c="'+esc(c)+'" aria-pressed="'+(c===cat)+'">'+esc(c)+'</button>'}).join("");
+}
+$("q").addEventListener("input",function(e){setQuery(e.target.value)});
+$("q").addEventListener("focus",function(){if(!pick&&PackMatcher.norm(q).length>=2){sugg=PackMatcher.search(INDEX,q,7);renderSug()}});
+$("q").addEventListener("keydown",function(e){
+  if(e.key==="ArrowDown"&&sugg.length){e.preventDefault();active=(active+1)%sugg.length;renderSug()}
+  else if(e.key==="ArrowUp"&&sugg.length){e.preventDefault();active=active<=0?sugg.length-1:active-1;renderSug()}
+  else if(e.key==="Enter"&&sugg.length){e.preventDefault();choose(active>=0?active:0)}
+  else if(e.key==="Escape"){closeSug()}
+});
+$("sug").addEventListener("mousedown",function(e){var li=e.target.closest("li");if(!li)return;e.preventDefault();choose(+li.getAttribute("data-i"))});
+document.addEventListener("mousedown",function(e){if(!e.target.closest(".search"))closeSug()});
+$("chips").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;cat=b.getAttribute("data-c");chips();render()});
+$("count").addEventListener("click",function(e){if(e.target.id==="clr"){$("q").value="";setQuery("");closeSug()}});
+$("try").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;$("q").value=b.textContent;cat="All";chips();setQuery(b.textContent);$("q").focus()});
+function setRoute(r){route=r;$("r-dom").setAttribute("aria-pressed",r==="dom");$("r-intl").setAttribute("aria-pressed",r==="intl");renderSug();render()}
+$("r-dom").addEventListener("click",function(){setRoute("dom")});
+$("r-intl").addEventListener("click",function(){setRoute("intl")});
+$("try").innerHTML='Try: '+["knife","Samsung Galaxy","power bank","biltong","Glock","perfume","golf clubs"].map(function(t){return '<button type="button">'+t+'</button>'}).join("");
+$("sources").innerHTML=Object.keys(SRC).map(function(k){return '<li><a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a></li>'}).join("");
+chips();render();
+</script>
