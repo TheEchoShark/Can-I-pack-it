@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Draws the app icons into app/icons. Needs Pillow:  pip install pillow"""
+"""Draws the app icons into docs/icons. Needs Pillow:  pip install pillow"""
 from pathlib import Path
 from PIL import Image, ImageDraw
 
 HERE = Path(__file__).parent
-OUT = HERE / "app" / "icons"
+OUT = HERE / "docs" / "icons"
 OUT.mkdir(parents=True, exist_ok=True)
 BG, FG = (11, 79, 138), (255, 255, 255)
 S = 1024  # draw large, then scale down for clean edges

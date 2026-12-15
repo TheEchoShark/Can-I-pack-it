@@ -8,7 +8,7 @@ Rules were reviewed on 15 December 2026 from SAA, SACAA and IATA material. This 
 
 | Path | What it is |
 | --- | --- |
-| `app/` | The finished app. Upload this folder to a web host. |
+| `docs/` | The finished app. GitHub Pages serves this folder. |
 | `build.py` | Holds all items, rules, brands and synonyms. Run it to rebuild everything. |
 | `template.html`, `matcher.js` | The page and the closest-match search. |
 | `make_icons.py` | Draws the app icons (needs `pip install pillow`). |
@@ -19,7 +19,7 @@ Rules were reviewed on 15 December 2026 from SAA, SACAA and IATA material. This 
 
 The app is a progressive web app. It needs to be served over HTTPS, then it installs like an app and works with no signal.
 
-1. Upload the contents of `app/` to any static host (GitHub Pages, Netlify and Cloudflare Pages all have free plans).
+1. Publish the `docs/` folder. On GitHub: Settings, Pages, Source Deploy from a branch, Branch `main`, Folder `/docs`, Save. The address is `https://YOUR-USERNAME.github.io/Can-I-pack-it/`. GitHub Pages on a private repository needs a paid GitHub plan, otherwise make the repository public. Netlify and Cloudflare Pages also work: set the publish folder to `docs`.
 2. Open the address on a phone.
    - **Android (Chrome):** tap Install app on the page, or the browser menu, then Install app.
    - **iPhone (Safari):** tap Share, then Add to Home Screen.
@@ -29,16 +29,16 @@ The app is a progressive web app. It needs to be served over HTTPS, then it inst
 
 1. Edit the `item(...)` entries in `build.py`. Each rule needs a source key from `SOURCES`.
 2. Run `python3 build.py`, then `node test_matcher.js`.
-3. Upload `app/` again. The offline cache version changes automatically, so phones pick up the new rules the next time they open the app with a signal.
+3. Commit and push. Pages republishes `docs/` by itself. The offline cache version changes automatically, so phones pick up the new rules the next time they open the app with a signal.
 
 ## Put it in the Play Store and App Store
 
-Not built here, because it needs Android Studio and Xcode plus developer accounts. The usual route is Capacitor, which wraps `app/` in a native shell:
+Not built here, because it needs Android Studio and Xcode plus developer accounts. The usual route is Capacitor, which wraps `docs/` in a native shell:
 
 ```
 npm init -y
 npm i @capacitor/core @capacitor/cli @capacitor/android @capacitor/ios
-npx cap init "Pack check" za.co.example.packcheck --web-dir=app
+npx cap init "Pack check" za.co.example.packcheck --web-dir=docs
 npx cap add android
 npx cap add ios
 npx cap sync

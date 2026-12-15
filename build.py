@@ -436,7 +436,7 @@ MANIFEST = {
 def build_app(page):
     """Wrap the page fragment as a standalone installable web app in ./app."""
     import hashlib
-    app = HERE / "app"
+    app = HERE / "docs"
     app.mkdir(exist_ok=True)
     marker = '<div class="wrap">'
     head, body = page.split(marker, 1)
@@ -447,11 +447,12 @@ def build_app(page):
     html = APP_HEAD + head + "</head><body>\n" + body[0] + "</script>\n" + APP_JS + "</body></html>\n"
     (app / "index.html").write_text(html, encoding="utf-8")
     version = hashlib.sha256(html.encode("utf-8")).hexdigest()[:10]
+    (app / ".nojekyll").write_text("", encoding="utf-8")
     (app / "sw.js").write_text(SW % {"version": version}, encoding="utf-8")
     (app / "manifest.webmanifest").write_text(json.dumps(MANIFEST, indent=2), encoding="utf-8")
     if not (app / "icons" / "icon-512.png").exists():
         print("icons missing: run  python3 make_icons.py")
-    print("app written to", app, "version", version)
+    print("site written to", app, "version", version)
 
 
 def main():
