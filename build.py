@@ -348,6 +348,12 @@ APP_HEAD = """<!doctype html>
 body{margin:0}
 [hidden]{display:none!important}
 button{-webkit-tap-highlight-color:transparent}
+.drag{display:none}
+@media (display-mode: window-controls-overlay){
+  :root{padding-top:env(titlebar-area-height,33px)}
+  .drag{display:flex;align-items:center;position:fixed;top:0;left:0;right:0;height:env(titlebar-area-height,33px);padding-left:max(12px,env(titlebar-area-x,0px));background:var(--bg);color:var(--muted);font:12px/1 var(--body);letter-spacing:.02em;z-index:40;-webkit-app-region:drag;app-region:drag;user-select:none}
+  html .bar{top:env(titlebar-area-height,33px)}
+}
 .install{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-top:20px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .install button{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border:0;border-radius:6px;background:var(--accent);color:var(--accent-fg);cursor:pointer}
 </style>
@@ -421,6 +427,7 @@ MANIFEST = {
     "start_url": "./",
     "scope": "./",
     "display": "standalone",
+    "display_override": ["window-controls-overlay", "standalone"],
     "orientation": "portrait",
     "background_color": "#eef1f4",
     "theme_color": "#0b4f8a",
@@ -444,7 +451,7 @@ def build_app(page):
     body = marker + body
     body = body.replace("<footer>", INSTALL_HTML + "<footer>", 1)
     body = body.rsplit("</script>", 1)
-    html = APP_HEAD + head + "</head><body>\n" + body[0] + "</script>\n" + APP_JS + "</body></html>\n"
+    html = APP_HEAD + head + "</head><body>\n" + '<div class="drag" aria-hidden="true">Can I pack it</div>\n' + body[0] + "</script>\n" + APP_JS + "</body></html>\n"
     (app / "index.html").write_text(html, encoding="utf-8")
     version = hashlib.sha256(html.encode("utf-8")).hexdigest()[:10]
     (app / ".nojekyll").write_text("", encoding="utf-8")

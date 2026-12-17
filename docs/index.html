@@ -17,6 +17,12 @@
 body{margin:0}
 [hidden]{display:none!important}
 button{-webkit-tap-highlight-color:transparent}
+.drag{display:none}
+@media (display-mode: window-controls-overlay){
+  :root{padding-top:env(titlebar-area-height,33px)}
+  .drag{display:flex;align-items:center;position:fixed;top:0;left:0;right:0;height:env(titlebar-area-height,33px);padding-left:max(12px,env(titlebar-area-x,0px));background:var(--bg);color:var(--muted);font:12px/1 var(--body);letter-spacing:.02em;z-index:40;-webkit-app-region:drag;app-region:drag;user-select:none}
+  html .bar{top:env(titlebar-area-height,33px)}
+}
 .install{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-top:20px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .install button{font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border:0;border-radius:6px;background:var(--accent);color:var(--accent-fg);cursor:pointer}
 </style>
@@ -92,6 +98,7 @@ footer a{color:var(--accent)}
 </style>
 
 </head><body>
+<div class="drag" aria-hidden="true">Can I pack it</div>
 <div class="wrap">
 <header>
   <div class="eyebrow">South Africa flights · prototype · reviewed 15 Dec 2026</div>

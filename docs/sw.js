@@ -1,5 +1,5 @@
 /* Offline cache for Can I pack it. Version changes whenever index.html changes. */
-const VERSION = "792b593319";
+const VERSION = "d93ec09519";
 const CACHE = "pack-check-" + VERSION;
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
                "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
