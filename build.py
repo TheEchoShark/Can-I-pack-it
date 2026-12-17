@@ -440,6 +440,32 @@ MANIFEST = {
 }
 
 
+DOMAIN = "canwepackit.co.za"
+
+PRIVACY = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy - Can I pack it</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem 1rem;color:#1c2630;background:#eef1f4}
+h1{font-size:1.6rem}h2{font-size:1.1rem;margin-top:1.6rem}a{color:#0b4f8a}</style></head><body>
+<p><a href="./">&larr; Back to Can I pack it</a></p>
+<h1>Privacy policy</h1>
+<p>Last updated 17 December 2026.</p>
+<h2>What we collect</h2>
+<p>Can I pack it does not collect, store or share any personal information. There are no accounts, no sign-in and no analytics. What you type into the search box stays on your device and is never sent to us.</p>
+<h2>What is stored on your device</h2>
+<p>The app saves its own pages and data on your device so it works offline. This is not personal information and you can remove it by uninstalling the app or clearing site data.</p>
+<h2>Third parties</h2>
+<p>The app loads no third-party scripts, trackers or fonts. If the links in the Sources section are opened, those websites have their own privacy policies.</p>
+<h2>Advertising</h2>
+<p>The app currently shows no ads. If ads are added later, this policy will be updated first to describe what the ad provider collects.</p>
+<h2>Not an official list</h2>
+<p>The app is an information aid and not an official list of prohibited items. Check with your airline before you travel.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="https://github.com/TheEchoShark/Can-I-pack-it/issues">open an issue on GitHub</a>.</p>
+</body></html>
+"""
+
+
 def build_app(page):
     """Wrap the page fragment as a standalone installable web app in ./app."""
     import hashlib
@@ -455,6 +481,12 @@ def build_app(page):
     (app / "index.html").write_text(html, encoding="utf-8")
     version = hashlib.sha256(html.encode("utf-8")).hexdigest()[:10]
     (app / ".nojekyll").write_text("", encoding="utf-8")
+    (app / "CNAME").write_text(DOMAIN + "\n", encoding="utf-8")
+    (app / "privacy.html").write_text(PRIVACY, encoding="utf-8")
+    wk = app / ".well-known"
+    wk.mkdir(exist_ok=True)
+    if not (wk / "assetlinks.json").exists():
+        (wk / "assetlinks.json").write_text("[]\n", encoding="utf-8")
     (app / "sw.js").write_text(SW % {"version": version}, encoding="utf-8")
     (app / "manifest.webmanifest").write_text(json.dumps(MANIFEST, indent=2), encoding="utf-8")
     if not (app / "icons" / "icon-512.png").exists():
