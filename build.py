@@ -440,7 +440,7 @@ MANIFEST = {
 }
 
 
-DOMAIN = "canwepackit.co.za"
+DOMAIN = "canipackit.co.za"
 
 PRIVACY = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
