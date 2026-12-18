@@ -539,7 +539,7 @@ INSTALL_HTML = """<section class="install" id="install" hidden>
 
 APP_JS = """<script>
 (function(){
-  if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+  if("serviceWorker" in navigator){var had=!!navigator.serviceWorker.controller,rl=false;navigator.serviceWorker.addEventListener("controllerchange",function(){if(had&&!rl){rl=true;location.reload()}});window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").then(function(r){r.update()}).catch(function(){})})}
   var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
   if(standalone)return;
   var box=document.getElementById("install"),txt=document.getElementById("ins-txt"),btn=document.getElementById("ins-btn"),dp=null;
@@ -576,17 +576,24 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  e.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((hit) => {
-      const cached = hit || (req.mode === "navigate" ? caches.match("index.html") : undefined);
-      const fresh = fetch(req)
+  const isPage = req.mode === "navigate" || url.pathname.endsWith("/") || url.pathname.endsWith("index.html");
+  if (isPage) {
+    // Pages: try the network first so updates show straight away, fall back to the saved copy when offline.
+    e.respondWith(
+      fetch(req, { cache: "no-cache" })
         .then((res) => {
-          if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+          if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => { c.put("index.html", copy.clone()); c.put(req, copy); }); }
           return res;
         })
-        .catch(() => cached);
-      return cached || fresh;
-    })
+        .catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match("index.html")))
+    );
+    return;
+  }
+  e.respondWith(
+    caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req).then((res) => {
+      if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+      return res;
+    }))
   );
 });
 """
