@@ -361,13 +361,15 @@ button{-webkit-tap-highlight-color:transparent}
 
 
 ADS_CFG = json.loads((HERE / "ads_config.json").read_text()) if (HERE / "ads_config.json").exists() else {}
-ADS_ON = bool(ADS_CFG.get("client") and ADS_CFG.get("slot_bottom") and ADS_CFG.get("slot_feed"))
+ADS_CLIENT = bool(ADS_CFG.get("client"))
+ADS_ON = ADS_CLIENT and bool(ADS_CFG.get("slot_bottom") and ADS_CFG.get("slot_feed"))
+ADS_TAG = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-%s" crossorigin="anonymous"></script>\n' % ADS_CFG.get("client", "")
 
 ADS_CSS = """
 .ad{margin:20px 0;padding:0;text-align:center;list-style:none}
 .ad small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#5b6b7a);margin-bottom:4px}
 .ad ins{display:block;min-height:0}
-.ad.off{display:none}
+.ad.off{height:0;overflow:hidden;margin:0}
 """
 
 ADS_BOTTOM = """<div class="ad off" id="ad-bottom"><small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-%(client)s" data-ad-slot="%(slot_bottom)s" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
@@ -375,22 +377,22 @@ ADS_BOTTOM = """<div class="ad off" id="ad-bottom"><small>Advertisement</small><
 
 ADS_JS = """<script>
 (function(){
-  var C=%(cfg)s,MAX_FEED=3,EVERY=4,pool=[],loaded=false,failed=false;
+  var C=%(cfg)s,MAX_FEED=3,EVERY=4,pool=[];
+  function watch(li){
+    var ins=li.querySelector("ins");
+    new MutationObserver(function(){li.classList.toggle("off",ins.getAttribute("data-ad-status")!=="filled")}).observe(ins,{attributes:true,attributeFilter:["data-ad-status"]});
+  }
   function mk(slot){
     var li=document.createElement("li");li.className="ad off";
     li.innerHTML='<small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-'+C.client+'" data-ad-slot="'+slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';
-    return li;
+    watch(li);return li;
   }
   function fill(el){
-    if(failed||!loaded||el._f)return;
-    el._f=1;el.classList.remove("off");
-    try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){el.classList.add("off")}
+    if(el._f)return;el._f=1;
+    try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}
   }
-  var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";
-  s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-"+C.client;
-  s.onload=function(){loaded=true;fill($("ad-bottom"));pool.forEach(function(e){if(e.isConnected)fill(e)})};
-  s.onerror=function(){failed=true};
-  document.head.appendChild(s);
+  var b=$("ad-bottom");if(b)watch(b);
+  if(b)fill(b);
   var t;
   window.PackAds={place:function(list){
     var items=list.querySelectorAll("li.item");
@@ -536,15 +538,15 @@ def build_app(page):
     bottom = ADS_BOTTOM % ADS_CFG if ADS_ON else ""
     body = body.replace("<footer>", INSTALL_HTML + bottom + "<footer>", 1)
     body = body.rsplit("</script>", 1)
-    ads_css = "<style>" + ADS_CSS + "</style>\n" if ADS_ON else ""
+    ads_css = (ADS_TAG if ADS_CLIENT else "") + ("<style>" + ADS_CSS + "</style>\n" if ADS_ON else "")
     ads_js = ADS_JS % {"cfg": json.dumps({k: ADS_CFG[k] for k in ("client", "slot_feed")})} if ADS_ON else ""
     html = APP_HEAD + ads_css + head + "</head><body>\n" + '<div class="drag" aria-hidden="true">Can I pack it</div>\n' + body[0] + "</script>\n" + APP_JS + ads_js + "</body></html>\n"
     (app / "index.html").write_text(html, encoding="utf-8")
     version = hashlib.sha256(html.encode("utf-8")).hexdigest()[:10]
     (app / ".nojekyll").write_text("", encoding="utf-8")
     (app / "CNAME").write_text(DOMAIN + "\n", encoding="utf-8")
-    (app / "privacy.html").write_text(PRIVACY_ADS if ADS_ON else PRIVACY, encoding="utf-8")
-    if ADS_ON:
+    (app / "privacy.html").write_text(PRIVACY_ADS if ADS_CLIENT else PRIVACY, encoding="utf-8")
+    if ADS_CLIENT:
         (app / "ads.txt").write_text("google.com, %s, DIRECT, f08c47fec0942fa0\n" % ADS_CFG["client"], encoding="utf-8")
     elif (app / "ads.txt").exists():
         (app / "ads.txt").unlink()
