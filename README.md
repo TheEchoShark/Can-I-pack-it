@@ -53,3 +53,14 @@ Replace `za.co.example.canipackit` with an identifier you own. Apple may reject 
 - Keep the "not an official list" wording and the source links.
 - Rules change. Set a review date and re-check SAA, SACAA and IATA. The IATA DGR 68th edition starts on 1 January 2027.
 - Add the other airlines (FlySafair, Airlink, Lift, CemAir) before presenting it as a general South African list. The current rules are mostly SAA's.
+
+## Ads (Google AdSense)
+
+Ads are built in but switched off. To turn them on, fill in `ads_config.json`:
+
+```json
+{"client": "pub-XXXXXXXXXXXXXXXX", "slot_bottom": "1234567890", "slot_feed": "0987654321"}
+```
+
+Then run `python3 build.py` and push. This adds the ad script, an `ads.txt` file and the ad wording in the privacy policy.
+Layout: one ad at the bottom of the page and one after every 4th result (at most 3), each labelled "Advertisement". Nothing shows offline or when a search has fewer than 4 results.

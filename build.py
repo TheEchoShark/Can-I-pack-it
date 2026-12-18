@@ -359,6 +359,55 @@ button{-webkit-tap-highlight-color:transparent}
 </style>
 """
 
+
+ADS_CFG = json.loads((HERE / "ads_config.json").read_text()) if (HERE / "ads_config.json").exists() else {}
+ADS_ON = bool(ADS_CFG.get("client") and ADS_CFG.get("slot_bottom") and ADS_CFG.get("slot_feed"))
+
+ADS_CSS = """
+.ad{margin:20px 0;padding:0;text-align:center;list-style:none}
+.ad small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#5b6b7a);margin-bottom:4px}
+.ad ins{display:block;min-height:0}
+.ad.off{display:none}
+"""
+
+ADS_BOTTOM = """<div class="ad off" id="ad-bottom"><small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-%(client)s" data-ad-slot="%(slot_bottom)s" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+"""
+
+ADS_JS = """<script>
+(function(){
+  var C=%(cfg)s,MAX_FEED=3,EVERY=4,pool=[],loaded=false,failed=false;
+  function mk(slot){
+    var li=document.createElement("li");li.className="ad off";
+    li.innerHTML='<small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-'+C.client+'" data-ad-slot="'+slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+    return li;
+  }
+  function fill(el){
+    if(failed||!loaded||el._f)return;
+    el._f=1;el.classList.remove("off");
+    try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){el.classList.add("off")}
+  }
+  var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";
+  s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-"+C.client;
+  s.onload=function(){loaded=true;fill($("ad-bottom"));pool.forEach(function(e){if(e.isConnected)fill(e)})};
+  s.onerror=function(){failed=true};
+  document.head.appendChild(s);
+  var t;
+  window.PackAds={place:function(list){
+    var items=list.querySelectorAll("li.item");
+    Array.prototype.forEach.call(list.querySelectorAll("li.ad"),function(a){a.remove()});
+    if(items.length<EVERY)return;
+    var n=0;
+    for(var i=EVERY;i<=items.length&&n<MAX_FEED;i+=EVERY,n++){
+      if(!pool[n])pool[n]=mk(C.slot_feed);
+      items[i-1].after(pool[n]);
+    }
+    clearTimeout(t);t=setTimeout(function(){pool.slice(0,n).forEach(fill)},1200);
+  }};
+  window.PackAds.place($("list"));
+})();
+</script>
+"""
+
 INSTALL_HTML = """<section class="install" id="install" hidden>
   <span><strong>Use it at the airport.</strong> <span id="ins-txt"></span></span>
   <button id="ins-btn" type="button" hidden>Install app</button>
@@ -466,6 +515,15 @@ h1{font-size:1.6rem}h2{font-size:1.1rem;margin-top:1.6rem}a{color:#0b4f8a}</styl
 """
 
 
+PRIVACY_ADS = PRIVACY.replace(
+    "<p>The app currently shows no ads. If ads are added later, this policy will be updated first to describe what the ad provider collects.</p>",
+    "<p>The app shows ads served by Google AdSense. Google and its partners may use cookies or similar identifiers on your device to show and measure ads and to limit how often you see the same ad. They may show ads based on your earlier visits to this and other websites. We do not receive this information and do not share anything about you with advertisers. You can manage personalised ads at <a href=\"https://adssettings.google.com\">adssettings.google.com</a> and read how Google uses data at <a href=\"https://policies.google.com/technologies/partner-sites\">policies.google.com/technologies/partner-sites</a>.</p>",
+).replace("does not collect, store or share any personal information.", "does not collect, store or share any personal information itself.").replace(
+    "<p>The app loads no third-party scripts, trackers or fonts. If the links",
+    "<p>Apart from the ad scripts described below, the app loads no third-party scripts, trackers or fonts. If the links",
+)
+
+
 def build_app(page):
     """Wrap the page fragment as a standalone installable web app in ./app."""
     import hashlib
@@ -475,14 +533,21 @@ def build_app(page):
     head, body = page.split(marker, 1)
     head = re.sub(r'<meta name="claude:[^>]*>\n?', "", head)
     body = marker + body
-    body = body.replace("<footer>", INSTALL_HTML + "<footer>", 1)
+    bottom = ADS_BOTTOM % ADS_CFG if ADS_ON else ""
+    body = body.replace("<footer>", INSTALL_HTML + bottom + "<footer>", 1)
     body = body.rsplit("</script>", 1)
-    html = APP_HEAD + head + "</head><body>\n" + '<div class="drag" aria-hidden="true">Can I pack it</div>\n' + body[0] + "</script>\n" + APP_JS + "</body></html>\n"
+    ads_css = "<style>" + ADS_CSS + "</style>\n" if ADS_ON else ""
+    ads_js = ADS_JS % {"cfg": json.dumps({k: ADS_CFG[k] for k in ("client", "slot_feed")})} if ADS_ON else ""
+    html = APP_HEAD + ads_css + head + "</head><body>\n" + '<div class="drag" aria-hidden="true">Can I pack it</div>\n' + body[0] + "</script>\n" + APP_JS + ads_js + "</body></html>\n"
     (app / "index.html").write_text(html, encoding="utf-8")
     version = hashlib.sha256(html.encode("utf-8")).hexdigest()[:10]
     (app / ".nojekyll").write_text("", encoding="utf-8")
     (app / "CNAME").write_text(DOMAIN + "\n", encoding="utf-8")
-    (app / "privacy.html").write_text(PRIVACY, encoding="utf-8")
+    (app / "privacy.html").write_text(PRIVACY_ADS if ADS_ON else PRIVACY, encoding="utf-8")
+    if ADS_ON:
+        (app / "ads.txt").write_text("google.com, %s, DIRECT, f08c47fec0942fa0\n" % ADS_CFG["client"], encoding="utf-8")
+    elif (app / "ads.txt").exists():
+        (app / "ads.txt").unlink()
     wk = app / ".well-known"
     wk.mkdir(exist_ok=True)
     if not (wk / "assetlinks.json").exists():

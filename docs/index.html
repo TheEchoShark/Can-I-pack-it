@@ -243,6 +243,7 @@ function render(){
       '<p class="note">'+esc(v.t)+'</p>'+
       '<div class="src">'+it.s.map(function(k){return '<a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a>'}).join("")+'</div></li>';
   }).join(""):'<li class="empty">No item matches “'+esc(q)+'”. Try the type of item instead of the brand, for example “knife” or “battery”. If it is not listed, ask your airline before you pack it.</li>';
+  if(window.PackAds)PackAds.place($("list"));
 }
 function renderSug(){
   var box=$("sug"),inp=$("q");
