@@ -450,9 +450,50 @@ ADS_CSS = """
 .ad small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#5b6b7a);margin-bottom:4px}
 .ad ins{display:block;min-height:0}
 .ad.off{height:0;overflow:hidden;margin:0}
+.noads .ad,.noads .adsbygoogle{display:none!important}
+.adfree{margin:16px 0;padding:12px 14px;border:1px solid var(--line,#d3dbe3);border-radius:8px;font-size:13.5px;line-height:1.5;background:var(--surface,#fff)}
+.adfree b{display:block;margin-bottom:4px}
+.adfree .af-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.adfree input{flex:1 1 160px;min-width:0;padding:8px 10px;border:1px solid var(--line,#d3dbe3);border-radius:6px;font:inherit;background:var(--bg,#fff);color:inherit}
+.adfree button,.adfree a.af-pay{padding:8px 12px;border:1px solid var(--accent,#0b4f8a);border-radius:6px;background:var(--accent,#0b4f8a);color:var(--accent-fg,#fff);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.adfree button.af-apply{background:none;color:var(--accent,#0b4f8a)}
+.adfree #af-msg{margin:6px 0 0;color:var(--muted,#5b6b7a)}
 """
 
 ADS_BOTTOM = """<div class="ad off" id="ad-bottom"><small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-%(client)s" data-ad-slot="%(slot_bottom)s" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+"""
+
+ADS_FREE = """<section class="adfree" id="adfree">
+  <b>Remove ads for %(months)s months</b>
+  <span id="af-text">%(pay_line)sIf you already paid, enter your code.</span>
+  <div class="af-row">%(pay_btn)s<input id="af-code" type="text" placeholder="Your code" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Ad-free code"><button class="af-apply" id="af-apply" type="button">Apply</button></div>
+  <p id="af-msg" role="status"></p>
+</section>
+"""
+
+ADS_FREE_JS = """<script>
+(function(){
+  var C=%(cfg)s,KEY="noads_until",box=document.getElementById("adfree");if(!box)return;
+  var msg=document.getElementById("af-msg");
+  function until(){try{return +localStorage.getItem(KEY)||0}catch(e){return 0}}
+  function show(){var u=until();
+    if(u>Date.now()){document.documentElement.classList.add("noads");
+      box.innerHTML="<b>Ads are off</b>Thank you. They stay off until "+new Date(u).toLocaleDateString(undefined,{day:"numeric",month:"long",year:"numeric"})+" on this device.";}
+  }
+  function hex(buf){return Array.prototype.map.call(new Uint8Array(buf),function(b){return("0"+b.toString(16)).slice(-2)}).join("")}
+  document.getElementById("af-apply").addEventListener("click",function(){
+    var code=document.getElementById("af-code").value.trim().toUpperCase().replace(/[^A-Z0-9]/g,"");
+    if(!code){msg.textContent="Enter your code first.";return}
+    if(!(window.crypto&&crypto.subtle)){msg.textContent="This browser cannot check codes. Open the site in Chrome.";return}
+    crypto.subtle.digest("SHA-256",new TextEncoder().encode(code)).then(function(h){
+      if(C.codes.indexOf(hex(h))>-1){
+        try{localStorage.setItem(KEY,String(Date.now()+C.months*30.5*864e5))}catch(e){msg.textContent="Could not save on this device.";return}
+        show();
+      }else msg.textContent="That code is not valid. Check it and try again."});
+  });
+  show();
+})();
+</script>
 """
 
 ADS_JS = """<script>
@@ -587,6 +628,7 @@ h1{font-size:1.6rem}h2{font-size:1.1rem;margin-top:1.6rem}a{color:#0b4f8a}</styl
 <p>The app saves its own pages and data on your device so it works offline. This is not personal information and you can remove it by uninstalling the app or clearing site data.</p>
 <h2>Third parties</h2>
 <p>The app loads no third-party scripts, trackers or fonts. If the links in the Sources section are opened, those websites have their own privacy policies.</p>
+<p>If you tap the link that offers a Google search, your browser opens Google in a new tab with the words you typed. That is Google\u2019s service and has its own privacy policy. Nothing is sent unless you tap the link.</p>
 <h2>Advertising</h2>
 <p>The app currently shows no ads. If ads are added later, this policy will be updated first to describe what the ad provider collects.</p>
 <h2>Not an official list</h2>
@@ -600,7 +642,7 @@ h1{font-size:1.6rem}h2{font-size:1.1rem;margin-top:1.6rem}a{color:#0b4f8a}</styl
 PRIVACY_ADS = PRIVACY.replace(
     "<p>The app currently shows no ads. If ads are added later, this policy will be updated first to describe what the ad provider collects.</p>",
     "<p>The app shows ads served by Google AdSense. Google and its partners may use cookies or similar identifiers on your device to show and measure ads and to limit how often you see the same ad. They may show ads based on your earlier visits to this and other websites. We do not receive this information and do not share anything about you with advertisers. You can manage personalised ads at <a href=\"https://adssettings.google.com\">adssettings.google.com</a> and read how Google uses data at <a href=\"https://policies.google.com/technologies/partner-sites\">policies.google.com/technologies/partner-sites</a>.</p>",
-).replace("does not collect, store or share any personal information.", "does not collect, store or share any personal information itself.").replace(
+).replace("<h2>Not an official list</h2>", "<h2>Ad-free option</h2>\n<p>If you buy the ad-free option, payment is handled by our payment provider, which has its own privacy policy. We do not receive your card details. After payment you are given a code. The code and the date your ad-free period ends are stored only on your device.</p>\n<h2>Not an official list</h2>").replace("does not collect, store or share any personal information.", "does not collect, store or share any personal information itself.").replace(
     "<p>The app loads no third-party scripts, trackers or fonts. If the links",
     "<p>Apart from the ad scripts described below, the app loads no third-party scripts, trackers or fonts. If the links",
 )
@@ -616,10 +658,20 @@ def build_app(page):
     head = re.sub(r'<meta name="claude:[^>]*>\n?', "", head)
     body = marker + body
     bottom = ADS_BOTTOM % ADS_CFG if ADS_ON else ""
+    free_cfg = {"months": ADS_CFG.get("months", 6), "codes": ADS_CFG.get("codes", [])}
+    pay = ADS_CFG.get("pay_url", "")
+    free = ""
+    if ADS_ON and (pay or free_cfg["codes"]):
+        free = ADS_FREE % {"months": free_cfg["months"],
+                           "pay_line": ("%s for %s months with no ads. " % (ADS_CFG.get("price_text", "$5"), free_cfg["months"])) if pay else "",
+                           "pay_btn": ('<a class="af-pay" href="%s" target="_blank" rel="noopener noreferrer">Pay and get a code</a>' % pay) if pay else ""}
+        bottom = free + bottom
     body = body.replace("<footer>", INSTALL_HTML + bottom + "<footer>", 1)
     body = body.rsplit("</script>", 1)
     ads_css = (ADS_TAG if ADS_CLIENT else "") + ("<style>" + ADS_CSS + "</style>\n" if ADS_ON else "")
     ads_js = ADS_JS % {"cfg": json.dumps({k: ADS_CFG[k] for k in ("client", "slot_feed")})} if ADS_ON else ""
+    if free:
+        ads_js += ADS_FREE_JS % {"cfg": json.dumps(free_cfg)}
     html = APP_HEAD + ads_css + head + "</head><body>\n" + '<div class="drag" aria-hidden="true">Can I pack it</div>\n' + body[0] + "</script>\n" + APP_JS + ads_js + "</body></html>\n"
     (app / "index.html").write_text(html, encoding="utf-8")
     version = hashlib.sha256(html.encode("utf-8")).hexdigest()[:10]

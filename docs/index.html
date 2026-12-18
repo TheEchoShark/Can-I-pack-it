@@ -56,6 +56,10 @@ h1{font-family:var(--display);font-size:clamp(28px,6vw,40px);line-height:1.1;mar
 .sug{position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--surface);border:1.5px solid var(--accent);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.18);max-height:min(60vh,420px);overflow-y:auto;z-index:25}
 .sug li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:8px 10px;border-radius:4px;cursor:pointer}
 .sug li[aria-selected="true"],.sug li:hover{background:var(--hover)}
+.sug li.ft{display:block;cursor:default;font-size:13px;line-height:1.45;color:var(--muted);border-top:1px solid var(--line);margin-top:4px;padding:10px}
+.sug li.ft.solo{border-top:0;margin-top:0;color:var(--fg)}
+.sug li.ft:hover{background:none}
+.sug li.ft a{color:var(--accent);font-weight:600}
 .sg-main{min-width:0;overflow-wrap:anywhere}
 .sg-main strong{font-weight:600}
 .sg-kind{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-left:6px}
@@ -372,19 +376,29 @@ function render(){
       '<div class="status">'+pill("Cabin",v.cabin)+pill("Hold",v.hold)+'</div>'+mo+
       '<p class="note">'+esc(v.t)+'</p>'+
       '<div class="src">'+it.s.map(function(k){return '<a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a>'}).join("")+'</div></li>';
-  }).join("")+(fb?'<li class="fb">'+CHECK+'</li>':""):'<li class="empty">Nothing in the list looks like “'+esc(q)+'”. '+CHECK+'</li>';
+  }).join("")+(fb?'<li class="fb">'+CHECK+'</li>':""):'<li class="empty">Nothing in the list looks like “'+esc(q)+'”. '+CHECK+(navigator.onLine===false?'':' <a href="'+esc(gurl())+'" target="_blank" rel="noopener noreferrer">Search Google for this</a>.')+'</li>';
   if(window.PackAds)PackAds.place($("list"));
 }
+function gurl(){
+  var where=route==="dom"?"a domestic flight in South Africa":"an international flight from South Africa";
+  return "https://www.google.com/search?q="+encodeURIComponent('is "'+q.trim()+'" allowed in cabin or hold luggage on '+where);
+}
+function gfoot(none){
+  if(navigator.onLine===false)return '<li class="ft'+(none?' solo':'')+'">'+(none?'<strong>This term doesn\u2019t match any of our articles.</strong> ':'')+'You are offline, so a web search is not available. Ask your airline before you pack it.</li>';
+  var a='<a href="'+esc(gurl())+'" target="_blank" rel="noopener noreferrer">';
+  return none?'<li class="ft solo"><strong>This term doesn\u2019t match any of our articles.</strong> Try this: '+a+'search Google for \u201cis '+esc(q.trim())+' allowed\u201d</a>. It opens in a new tab.</li>'
+    :'<li class="ft">Do these articles not match your item? '+a+'Click here</a> to search Google.</li>';
+}
 function renderSug(){
-  var box=$("sug"),inp=$("q");
-  if(!sugg.length){box.hidden=true;inp.setAttribute("aria-expanded","false");inp.removeAttribute("aria-activedescendant");return}
+  var box=$("sug"),inp=$("q"),want=!pick&&PackMatcher.norm(q).length>=2;
+  if(!sugg.length&&!want){box.hidden=true;inp.setAttribute("aria-expanded","false");inp.removeAttribute("aria-activedescendant");return}
   box.innerHTML=sugg.map(function(s,i){
     var it=BYID[s.id],v=view(it);
     return '<li role="option" id="o'+i+'" data-i="'+i+'" aria-selected="'+(i===active)+'">'+
       '<span class="sg-main"><strong>'+esc(s.term)+'</strong><span class="sg-kind">'+KIND[s.kind]+'</span></span>'+
-      '<span class="sg-sub">'+esc(it.n)+' · '+esc(it.c)+'</span>'+
+      '<span class="sg-sub">'+esc(it.n)+' \u00b7 '+esc(it.c)+'</span>'+
       '<span class="sg-st">'+dot("Cabin",v.cabin)+dot("Hold",v.hold)+'</span></li>';
-  }).join("");
+  }).join("")+(want?gfoot(!sugg.length):"");
   box.hidden=false;inp.setAttribute("aria-expanded","true");
   if(active>=0)inp.setAttribute("aria-activedescendant","o"+active);else inp.removeAttribute("aria-activedescendant");
 }
@@ -410,7 +424,7 @@ $("q").addEventListener("keydown",function(e){
   else if(e.key==="Enter"&&sugg.length){e.preventDefault();choose(active>=0?active:0)}
   else if(e.key==="Escape"){closeSug()}
 });
-$("sug").addEventListener("mousedown",function(e){var li=e.target.closest("li");if(!li)return;e.preventDefault();choose(+li.getAttribute("data-i"))});
+$("sug").addEventListener("mousedown",function(e){var li=e.target.closest("li");if(!li||li.classList.contains("ft"))return;e.preventDefault();choose(+li.getAttribute("data-i"))});
 document.addEventListener("mousedown",function(e){if(!e.target.closest(".search"))closeSug()});
 $("chips").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;cat=b.getAttribute("data-c");chips();render()});
 $("count").addEventListener("click",function(e){if(e.target.id==="clr"){$("q").value="";setQuery("");closeSug()}});
@@ -420,6 +434,7 @@ $("r-dom").addEventListener("click",function(){setRoute("dom")});
 $("r-intl").addEventListener("click",function(){setRoute("intl")});
 $("try").innerHTML='Try: '+["knife","Samsung Galaxy","power bank","biltong","Glock","perfume","golf clubs"].map(function(t){return '<button type="button">'+t+'</button>'}).join("");
 $("sources").innerHTML=Object.keys(SRC).map(function(k){return '<li><a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a></li>'}).join("");
+addEventListener("online",renderSug);addEventListener("offline",renderSug);
 chips();render();
 </script>
 <script>
