@@ -69,6 +69,7 @@ footer ul{margin:0;padding-left:18px}
 footer a{color:var(--accent)}
 @media (max-width:560px){.chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}.chips button{flex:none;white-space:nowrap;scroll-snap-align:start}.item{grid-template-columns:minmax(0,1fr)}.pill{flex:1;min-width:0}.sug li{grid-template-columns:minmax(0,1fr)}.sg-st{grid-column:1;grid-row:auto}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.fb{list-style:none;padding:12px 14px;border:1px dashed var(--line,#8886);border-radius:10px;font-size:.9rem;line-height:1.45}
 </style>
 
 <div class="wrap">
@@ -118,6 +119,8 @@ function view(it){var r=it.route?it.route[route]:it;return{cabin:r.cabin,hold:r.
 function pill(k,v){return '<div class="pill '+v+'"><small>'+k+'</small><span>'+SYM[v]+" "+LABEL[v]+"</span></div>"}
 function dot(k,v){return '<span class="dot '+v+'" title="'+k+': '+LABEL[v]+'">'+k+" "+SYM[v]+"</span>"}
 
+var FB={close:"No exact match, but these are the closest items. Check that the rule fits what you are packing.",similar:"No exact match. These have similar names, so check they are the right thing.",hint:"We could not find that exact item. Going by the words you typed, it may be one of these."};
+var CHECK='<strong>Not on the list?</strong> Most ordinary personal items are allowed. Look for these before you pack: a battery or lithium cell, a liquid, gel or aerosol, anything sharp, anything flammable or under pressure, anything that looks like a weapon, and food, plants or animals. Search for that part by name. If you are still unsure, ask your airline before you pack it.';
 function matches(){
   if(pick)return[{id:pick,term:pickTerm,kind:pickKind}];
   if(PackMatcher.norm(q).length>=2)return PackMatcher.search(INDEX,q,60);
@@ -130,14 +133,18 @@ function render(){
   var c=out.length+(searching?" match"+(out.length===1?"":"es"):" of "+ITEMS.length+" items")+" · "+label;
   if(searching)c+=' <button id="clr" type="button">Show all items</button>';
   $("count").innerHTML=c;
-  $("list").innerHTML=out.length?out.map(function(m){
+  var fb=null;
+  if(!out.length&&searching&&!pick&&cat==="All")fb=PackMatcher.closest(INDEX,q,6,BYID);
+  if(fb&&fb.results.length){out=fb.results;
+    $("count").innerHTML='No exact match for “'+esc(q)+'”. Closest results · '+label+' <button id="clr" type="button">Show all items</button>';}
+  $("list").innerHTML=out.length?(fb&&fb.results.length?'<li class="fb">'+FB[fb.tier]+'</li>':"")+out.map(function(m){
     var it=BYID[m.id],v=view(it);
-    var mo=(m.term&&m.term.toLowerCase()!==it.n.toLowerCase())?'<p class="mo">Matched on “'+esc(m.term)+'” ('+KIND[m.kind].toLowerCase()+')</p>':"";
+    var mo=m.why?'<p class="mo">'+esc(m.why)+'</p>':(m.term&&m.term.toLowerCase()!==it.n.toLowerCase())?'<p class="mo">'+(fb?'Closest to “':'Matched on “')+esc(m.term)+'” ('+KIND[m.kind].toLowerCase()+')</p>':"";
     return '<li class="item"><div><div class="cat">'+esc(it.c)+'</div><h3>'+esc(it.n)+'</h3></div>'+
       '<div class="status">'+pill("Cabin",v.cabin)+pill("Hold",v.hold)+'</div>'+mo+
       '<p class="note">'+esc(v.t)+'</p>'+
       '<div class="src">'+it.s.map(function(k){return '<a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a>'}).join("")+'</div></li>';
-  }).join(""):'<li class="empty">No item matches “'+esc(q)+'”. Try the type of item instead of the brand, for example “knife” or “battery”. If it is not listed, ask your airline before you pack it.</li>';
+  }).join("")+(fb?'<li class="fb">'+CHECK+'</li>':""):'<li class="empty">Nothing in the list looks like “'+esc(q)+'”. '+CHECK+'</li>';
   if(window.PackAds)PackAds.place($("list"));
 }
 function renderSug(){

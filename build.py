@@ -25,12 +25,20 @@ SOURCES = {
     "ltsa": ("Lithuanian CAA summary of ICAO passenger provisions", "https://ltsa.lrv.lt/en/sector-activities/civil-aviation/transport-of-dangerous-goods/provisions-for-dangerous-goods-carried-by-passengers-or-crew/"),
     "timeout": ("Time Out Durban report on SACAA power bank rules", "https://www.timeout.com/durban/news/can-you-take-a-power-bank-on-your-next-flight-063026"),
     "safair": ("FlySafair packing help", "https://flysafair.zendesk.com/hc/en-us/articles/207329815-Packing"),
+    "iata68a": ("IATA DGR 68th ed., table 2.3.A (passengers and crew)", "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.a.pdf"),
+    "iatamob": ("IATA guidance on battery-powered mobility aids", "https://www.iata.org/en/programs/cargo/dgr/dgr-guidance/"),
+    "etihad": ("Etihad dangerous goods carriage guide (IATA rules)", "https://www.etihad.com/content/dam/eag/etihadairways/etihadcom/2025/pdf/help/dangerous-goods-carriage-guide.pdf"),
+    "saaspecial": ("SAA special baggage (instruments and pets)", "https://www.flysaa.com/za/en/manageMyTrip/baggage/firearms.html"),
+    "saaanimals": ("SAA animals as checked baggage", "https://www.flysaa.com/manage-fly/baggage/checked-baggage/animals"),
+    "saarestrict": ("SAA baggage restrictions page", "https://test.flysaa.com/za/en/flyingSAA/baggage/baggageRestrictions.html"),
+    "iolgifts": ("IOL: flying with sports gear and gifts (2019)", "https://iol.co.za/travel/2019-12-04-flying-with-christmas-gifts-we-answer-some-faqs/"),
     "gov": ("South African government: goods you may bring into South Africa", "https://www.gov.za/faq/travel-tourism/what-goods-may-i-bring-south-africa"),
 }
 
 PH, BA, FD, TO, MD = "Phones and electronics", "Batteries and power", "Food and drink", "Toiletries and liquids", "Medical and baby"
 WP, KT, SP, FF, LG = "Weapons and self-defence", "Knives and tools", "Sports equipment", "Fire and flammables", "Large items"
-CATEGORIES = [PH, BA, FD, TO, MD, WP, KT, SP, FF, LG]
+EV = "Everyday items and animals"
+CATEGORIES = [PH, BA, FD, TO, MD, WP, KT, SP, FF, LG, EV]
 
 ITEMS = []
 
@@ -160,8 +168,8 @@ item("medicine", "Medicine, eye drops and contact lens solution", MD, "yes", "ye
      syn="medication, medicine, pills, tablets, painkillers, eye drops, saline, contact lens solution, cough syrup, inhaler, prescription, antibiotics, vitamins, supplements, antihistamine",
      brands="Panado, Disprin, Grand-Pa, Voltaren, Nurofen, Lemsip, Rennie, Strepsils, Allergex")
 item("syringe", "Syringes, needles and insulin", MD, "cond", "ask",
-     "Allowed in the cabin if accompanied by clearly labelled medication such as insulin. Unlabelled substances with syringes may be refused. Liquids for diabetic passengers are exempt from the cabin liquid limit. Keep the prescription or a doctor's letter with you.",
-     "saachart",
+     "SAA allows them in the cabin if accompanied by clearly labelled medication such as insulin. Unlabelled substances with syringes may be refused. Liquids for diabetic passengers are exempt from the cabin liquid limit. Keep the prescription or a doctor's letter with you. FlySafair's packing page lists medical needles as checked baggage only, so ask FlySafair before you fly with them.",
+     "saachart safair",
      syn="syringe, needle, insulin, injection, diabetic, insulin pen, epipen, lancet, glucose monitor, sharps",
      brands="EpiPen, NovoPen, Lantus, Humalog, OneTouch, Accu-Chek")
 item("babyfood", "Baby formula, milk and baby food", MD, "yes", "yes",
@@ -212,15 +220,15 @@ item("flarepistol", "Flare pistol", WP, "no", "no",
 item("knife", "Knife (pocket, kitchen, Swiss Army or multi-tool)", KT, "ask", "yes",
      "Not named individually on the SAA chart. Every bladed item the chart does name is checked baggage only, so pack knives in the hold and check with your airline before taking one in the cabin.",
      "saachart",
-     syn="knife, knives, pocket knife, penknife, kitchen knife, steak knife, bread knife, chef knife, butter knife, cutlery, multi-tool, multitool, machete, panga, blade, sharp object, cleaver, letter opener, fruit knife, braai tongs",
+     syn="knife, knives, pocket knife, penknife, kitchen knife, steak knife, bread knife, chef knife, butter knife, cutlery, multi-tool, multitool, blade, sharp object, cleaver, letter opener, fruit knife, braai tongs",
      brands="Victorinox, Swiss Army, Leatherman, Opinel, Gerber, Wusthof, Zwilling, Tramontina, Okapi, Tefal")
 item("huntknife", "Hunting knife", KT, "no", "yes", "Checked baggage only.", "saachart",
-     syn="hunting knife, skinning knife, bowie knife, survival knife, fixed blade knife, bushcraft knife",
+     syn="hunting knife, skinning knife, bowie knife, survival knife, fixed blade knife, bushcraft knife, machete, panga, bush knife",
      brands="Buck, Gerber, Ka-Bar, Morakniv")
 item("kirpan", "Religious knife", KT, "no", "yes", "Checked baggage only.", "saachart",
      syn="religious knife, kirpan, ceremonial knife, ritual knife")
 item("scissors", "Metal scissors with pointed tips", KT, "no", "yes",
-     "Checked baggage only. The chart does not mention blunt-tipped or plastic scissors, so ask your airline about those.", "saachart",
+     "Checked baggage only. FlySafair's packing page says scissors of any kind are not allowed in hand luggage. The SAA chart does not mention blunt-tipped or plastic scissors, so ask your airline about those.", "saachart safair",
      syn="scissors, shears, pair of scissors, craft scissors, nail scissors, sewing scissors, pointed scissors",
      brands="Fiskars, Singer")
 item("boxcutter", "Box cutter", KT, "no", "yes", "Checked baggage only.", "saachart",
@@ -296,6 +304,64 @@ item("tv", "Televisions and plasma screens", LG, "no", "no", "SAA refuses these 
 item("carparts", "Car and motorcycle parts", LG, "no", "no", "SAA refuses these as baggage. Send them as cargo.", "saa",
      syn="car parts, motorcycle parts, engine, exhaust, gearbox, alternator, brake pads, rims, mag wheels, tyre, spares")
 
+# ---------- Added 18 Dec 2026: more items, each with a source ----------
+item("hairgas", "Gas-powered curling iron or hair styler", TO, "cond", "cond",
+     "Allowed one per passenger, with the safety cover fitted over the heating element. Do not use it on board. Spare gas cartridges are not allowed in any bag.", "iata68b etihad",
+     syn="cordless curling iron, gas curling iron, butane hair styler, gas hair straightener, cordless hair curler, gas curler",
+     brands="Babyliss gas, Wahl gas, Conair gas, Ronson gas styler, Tresemme gas")
+item("campstove", "Camping stove or fuel bottle", FF, "cond", "cond",
+     "Only allowed if the fuel tank or bottle is completely drained of liquid fuel and made safe. Gas canisters and anything holding fuel are forbidden, because SAA lists flammable liquids and gases as prohibited. Ask your airline before you pack one.", "etihad saa",
+     syn="camping stove, camp stove, gas stove, portable stove, fuel bottle, jetboil, trangia, cooking stove, braai gas, gas cooker, camping gas",
+     brands="Primus, MSR, Jetboil, Coleman, Campmaster, Gelert, Trangia, Optimus, Snow Peak, Kovea, Gaz")
+item("mobility", "Battery-powered wheelchair or mobility aid", MD, "ask", "cond",
+     "IATA allows them with conditions: the battery must be protected and secured, and the airline must be told in advance. Lithium-ion mobility aids have extra rules. Contact your airline before you book.", "iata68a iatamob",
+     syn="wheelchair, electric wheelchair, power chair, mobility scooter, mobility aid, motorised wheelchair, walker with battery, scooter for disabled, e-wheelchair",
+     brands="Invacare, Pride Mobility, Permobil, Quickie, Drive Medical, Sunrise Medical, Ottobock, Whill")
+item("pet", "Pets and other animals", EV, "ask", "ask",
+     "SAA's pages differ. One says domestic flights take pets as checked baggage. Another says all animals must travel as manifested cargo. Service dogs are the exception and are carried free. Contact your airline before you book. Other countries have their own import rules.", "saaspecial saaanimals",
+     syn="dog, cat, pet, puppy, kitten, animal, bird, parrot, rabbit, hamster, guinea pig, reptile, snake, lizard, tortoise, fish, service dog, guide dog, emotional support animal, pet carrier",
+     brands="Labrador, German Shepherd, Boerboel, Rottweiler, Staffie, Jack Russell, Poodle, Pug, Chihuahua, Husky, Siamese, Persian cat, Budgie, African grey")
+item("instrument_small", "Flute, clarinet or oboe", EV, "yes", "ask",
+     "SAA lists these as hand baggage if they fit the size and weight limits. An instrument counts as your hand baggage item.", "saaspecial",
+     syn="flute, clarinet, oboe, piccolo, recorder, harmonica, small instrument, woodwind, ukulele, penny whistle, saxophone case",
+     brands="Yamaha flute, Buffet Crampon, Selmer, Jupiter, Pearl flute, Gemeinhardt")
+item("instrument_large", "Guitar, French horn or contrabassoon", EV, "cond", "yes",
+     "SAA lists these as checked or additional baggage, or you can buy an extra seat to carry one in the cabin.", "saaspecial",
+     syn="guitar, acoustic guitar, electric guitar, bass guitar, french horn, contrabassoon, banjo, mandolin, cello, trumpet case, trombone, tuba, bassoon, violin, viola, keyboard, piano keyboard, drum, drums, bongo, djembe",
+     brands="Fender, Gibson, Ibanez, Yamaha guitar, Taylor guitar, Martin guitar, Epiphone, Takamine, Cort, Roland keyboard, Casio keyboard, Korg, Stentor, Tama, Pearl drums")
+item("doublebass", "Double bass", EV, "no", "yes",
+     "SAA lists a double bass as checked or additional baggage only.", "saaspecial",
+     syn="double bass, upright bass, contrabass, bass fiddle, string bass")
+item("sewing", "Sewing kit, nail file, nail clippers or knitting needles", KT, "no", "yes",
+     "FlySafair says these are not allowed in hand luggage but can go in checked luggage.", "safair",
+     syn="sewing kit, nail file, nail clippers, nail clipper, knitting needles, knitting needle, sewing needle, crochet hook, needle and thread, pins, tweezers, manicure set, nail scissors, cuticle cutter, hair clippers",
+     brands="Singer, Prym, Clover, Addi, Tweezerman, Wahl clippers, Philips clippers")
+item("sanitiser", "Hand sanitiser (alcohol-based)", TO, "yes", "yes",
+     "SAA allows alcohol-based hand sanitiser in reasonable quantities for your own use, in cabin and checked baggage.", "saa",
+     syn="hand sanitiser, hand sanitizer, sanitiser, sanitizer, alcohol gel, hand gel, antibacterial gel, wet wipes, disinfectant wipes",
+     brands="Dettol, Purell, Sanex, Handy Andy, Savlon, Domestos, Medi-Clean",
+     route={"dom": ("yes", "yes", "SAA allows alcohol-based hand sanitiser in reasonable quantities for your own use, in cabin and checked baggage."),
+            "intl": ("cond", "yes", "SAA allows it in reasonable quantities, but on international departures cabin containers must be 100 ml or less and fit in a clear resealable bag.")})
+item("note7", "Samsung Galaxy Note 7", PH, "no", "no",
+     "SAA prohibits this phone on your person, in cabin baggage, in checked baggage and as cargo.", "saarestrict",
+     syn="note 7, galaxy note7, note seven, samsung note 7, recalled phone")
+item("alc_over70", "Alcohol over 70%", FD, "no", "no",
+     "IATA's allowed list stops at 70% alcohol by volume. Stronger drinks, such as some absinthe and overproof spirits, are not covered, so treat them as not allowed.", "iata68b",
+     syn="overproof rum, absinthe, everclear, grain alcohol, pure alcohol, 95 percent alcohol, 96 percent alcohol, ethanol, methylated spirits, rubbing alcohol bottle, moonshine, pure spirit",
+     brands="Everclear, Bacardi 151, Wray and Nephew overproof, Stroh 80, Sailor Jerry overproof")
+item("fishing", "Fishing rod and tackle", SP, "ask", "yes",
+     "IOL reports that fishing equipment is allowed when safely packed in a proper bag. Hooks, knives and lures are sharp items, so pack those in checked baggage.", "iolgifts safair",
+     syn="fishing rod, fishing reel, fishing tackle, tackle box, fishing hooks, lures, fishing line, fly rod, spinning rod, landing net, harpoon",
+     brands="Shimano, Daiwa, Penn, Abu Garcia, Okuma, Rapala, Sage, Fenwick, Kingfisher, Rovex")
+item("sportsgear", "Tennis racket, skis, surfboard or bowling ball", SP, "ask", "yes",
+     "IOL reports that golf, ski, fishing, hockey, surfing, tennis and tenpin bowling equipment is allowed when safely packed in a proper bag. Large or heavy pieces usually go in the hold. Ask your airline about size and weight limits.", "iolgifts",
+     syn="tennis racket, tennis racquet, squash racket, badminton racket, skis, ski, snowboard, surfboard, bodyboard, paddle board, skateboard, bowling ball, rugby ball, football, soccer ball, basketball, netball, helmet, cycling helmet, yoga mat, dumbbell, kettlebell, skipping rope, gym equipment, boxing gloves, shin guards, scuba gear, snorkel, wetsuit",
+     brands="Wilson, Head, Babolat, Prince, Yonex, Slazenger, Gilbert, Adidas ball, Nike ball, Rossignol, Burton, Billabong, Quiksilver, Rip Curl")
+item("everyday", "Clothing, shoes, bags, books and everyday personal items", EV, "yes", "yes",
+     "These are not named on SAA's prohibited items chart. If the item has a battery, a liquid, an aerosol or a sharp part, that part has its own rule, so search for it.", "saachart",
+     syn="clothes, clothing, shirt, t-shirt, jeans, trousers, pants, shorts, dress, skirt, jacket, coat, jersey, hoodie, socks, underwear, shoes, sneakers, boots, sandals, flip flops, hat, cap, scarf, gloves, belt, bag, backpack, handbag, wallet, purse, sunglasses, glasses, spectacles, jewellery, jewelry, ring, necklace, bracelet, umbrella, book, magazine, notebook, pen, pencil, passport, towel, blanket, pillow, teddy bear, toy, soft toy, doll, lego, board game, playing cards, cards, travel pillow, eye mask, earplugs, charger cable, usb cable, adapter, plug adapter, toothbrush, hairbrush, comb, makeup bag, suitcase, luggage, laptop bag, gift, gift wrap, souvenir",
+     brands="Nike, Adidas, Puma, Levi's, Zara, H&M, Woolworths clothing, Mr Price, Truworths, Edgars, Pep, Ackermans, Cotton On, Billabong clothing, Jeep, Samsonite, American Tourister, Kathmandu, The North Face, Columbia, Rayban, Oakley, Casio watch, Rolex, Fossil, Pandora")
+
 
 def validate():
     ids = set()
@@ -326,6 +392,20 @@ def build_terms():
             add(t, it["id"], "synonym")
         for t in it["brands"]:
             add(t, it["id"], "brand")
+    # Generated brand and product terms. First assignment of a term wins, so the hand-written items above
+    # always take priority, and each term points to only one item.
+    import termgen_electronics, termgen_food, termgen_misc
+    ids = {it["id"] for it in ITEMS}
+    taken = {k[0] for k in seen}
+    for mod in (termgen_electronics, termgen_food, termgen_misc):
+        for t, iid, kind in mod.terms():
+            if iid not in ids:
+                continue
+            norm = re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+            if not norm or norm in taken or len(norm) < 2:
+                continue
+            taken.add(norm)
+            add(t, iid, kind)
     return terms
 
 

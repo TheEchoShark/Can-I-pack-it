@@ -35,12 +35,37 @@ for (const [q, id, n] of cases) {
   if (!ok) fail++;
   console.log((ok ? "ok   " : "FAIL ") + JSON.stringify(q).padEnd(28) + "-> " + r.slice(0, 4).map(x => x.id + ":" + Math.round(x.score)).join(", "));
 }
-// noise checks: nonsense must return nothing
-for (const q of ["zzzzqx", "a", "xylophone orchestra"]) {
+// everyday goods and brands added later
+const extra = [["vase", "everyday", 1], ["birthday card", "everyday", 1], ["teddy bear", "everyday", 1], ["nike", "everyday", 1],
+  ["iphone 17 pro", "phone", 1], ["thinkpad x1 carbon", "laptop", 1], ["elf bar bc5000", "vape", 1], ["20000mah", "powerbank", 1],
+  ["castle lager", "alc24", 1], ["jack daniels", "alc70", 1], ["coca cola", "toiletries", 1], ["lynx africa", "toiletries", 1],
+  ["xylophone", "instrument_small", 1], ["machete", "huntknife", 1]];
+for (const [q, id, n] of extra) {
+  const r = M.search(idx, q, 8);
+  const pos = r.findIndex(x => x.id === id);
+  const ok = pos > -1 && pos < n;
+  if (!ok) fail++;
+  console.log((ok ? "ok   " : "FAIL ") + JSON.stringify(q).padEnd(28) + "-> " + r.slice(0, 4).map(x => x.id + ":" + Math.round(x.score)).join(", "));
+}
+// searches that match nothing: exact search must stay empty, closest() must still give an answer for anything that looks like a thing
+const known = {};
+data.ITEMS.forEach(i => (known[i.id] = 1));
+M.HINTS.forEach(h => h[1].forEach(id => { if (!known[id]) { fail++; console.log("FAIL hint points to unknown item " + id); } }));
+for (const q of ["zzzzqx", "a"]) {
   const r = M.search(idx, q, 8);
   const ok = r.length === 0;
   if (!ok) fail++;
-  console.log((ok ? "ok   " : "FAIL ") + JSON.stringify(q).padEnd(28) + "-> " + (r.map(x => x.id).join(", ") || "(none)"));
+  console.log((ok ? "ok   " : "FAIL ") + JSON.stringify(q).padEnd(28) + "-> exact search empty");
 }
-console.log(fail ? fail + " failed" : "all passed", "of", cases.length + 3);
+const fallback = [["rechargeable fan", "spare100"], ["glittery spray thing", "toiletries"], ["sharp pointy thing", "knife"],
+  ["wooden duck whistle", "instrument_small"], ["petrol can", "flammable"], ["flavoured liquid", "toiletries"],
+  ["smoothy", "toiletries"], ["moonlight lamp battery", "spare100"], ["grandmas ashes", null], ["qwzxv blorf", null]];
+for (const [q, id] of fallback) {
+  const c = M.closest(idx, q, 6, known);
+  const ids = c.results.map(r => r.id);
+  const ok = id ? ids.indexOf(id) > -1 : true;
+  if (!ok) fail++;
+  console.log((ok ? "ok   " : "FAIL ") + JSON.stringify(q).padEnd(28) + "-> " + c.tier + ": " + (ids.join(", ") || "(none)"));
+}
+console.log(fail ? fail + " failed" : "all passed", "of", cases.length + extra.length + 2 + fallback.length);
 process.exit(fail ? 1 : 0);

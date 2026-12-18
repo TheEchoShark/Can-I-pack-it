@@ -64,3 +64,16 @@ Ads are built in but switched off. To turn them on, fill in `ads_config.json`:
 
 Then run `python3 build.py` and push. This adds the ad script, an `ads.txt` file and the ad wording in the privacy policy.
 Layout: one ad at the bottom of the page and one after every 4th result (at most 3), each labelled "Advertisement". Nothing shows offline or when a search has fewer than 4 results.
+
+
+## Word matrix and search
+
+`build.py` builds a word matrix of about 18,000 search terms (brands, models, products and everyday names) that all point to one of the
+76 rules. The generated terms live in `termgen_electronics.py`, `termgen_food.py` and `termgen_misc.py`. A term only helps people find the
+type of item. The rule shown is always the rule for that type, never a rule for the specific model. Hand-written items win when a term
+appears in more than one place.
+
+When a search matches nothing, `PackMatcher.closest()` tries weak word matches, then similar spelling, then keywords such as battery, spray,
+liquid or sharp. If there is still nothing, the page shows a short checklist and tells the person to ask their airline.
+
+Run `python3 build.py` and then `node test_matcher.js`.
